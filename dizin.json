@@ -15,27 +15,49 @@
     "tarih": "2026-12-15",
     "ulke": "",
     "url": "https://themachinemaker.com/news/fujian-kunbao-starts-production-at-new-primetals-supplied-cold-rolling-mill/",
-    "cumle": "Fujian Kunbao, Primetals tarafından tedarik edilen yeni soğuk haddehane tesisinde üretime başladı."
+    "cumle": "Fujian Kunbao, Primetals tarafından tedarik edilen yeni soğuk haddehane tesisinde üretime başladı.",
+    "firmalar": [
+     [
+      "Sanbao / Fujian Kunbao",
+      "u"
+     ],
+     [
+      "Primetals",
+      "e"
+     ]
+    ]
    },
    {
     "baslik": "Tosyali Algerie launches galvanized steel production",
     "firma": "Tosyali Algerie",
-    "hat": "Soguk hadde",
+    "hat": "Galvaniz hatti (CGL)",
     "asama": "Ilk urun",
     "tarih": "2026-12-17",
     "ulke": "Cezayir",
     "url": "https://gmk.center/en/news/tosyali-algerie-launches-galvanized-steel-production/",
-    "cumle": "Tosyali Algerie, Cezayir'deki 1.780 mm soğuk haddeleme kompleksinde yeni sürekli sıcak daldırma galvaniz hattını devreye aldı."
+    "cumle": "Tosyali Algerie, Cezayir'deki 1.780 mm soğuk haddeleme kompleksinde yeni sürekli sıcak daldırma galvaniz hattını devreye aldı.",
+    "firmalar": [
+     [
+      "Tosyalı",
+      "u"
+     ]
+    ]
    },
    {
     "baslik": "AM/NS India Commissions Automotive Steel Complex At Hazira, Plans Automotive Steel Service Centre In Gujarat Too",
     "firma": "AM/NS India",
-    "hat": "Dilme / boy kesme / SSC",
+    "hat": "Soguk hadde",
     "asama": "Ilk urun",
-    "tarih": "2026-12-20",
+    "tarih": "2026-12-21",
     "ulke": "Hindistan",
     "url": "https://motoring-trends.com/manufacturing/amns-india-commissions-automotive-steel-complex-at-hazira-plans-automotive-steel-service-centre-in-gujarat-too",
-    "cumle": "AM/NS India, Hazira'daki otomotiv çelik kompleksini devreye aldı ve Sanand'da yıllık 500.000 ton kapasiteli bir otomotiv çelik servis merkezi kurmayı planlıyor."
+    "cumle": "AM/NS India, Hazira'daki otomotiv çelik kompleksini devreye aldı ve Sanand'da yıllık 500.000 ton kapasiteli bir otomotiv çelik servis merkezi kurmayı planlıyor.",
+    "firmalar": [
+     [
+      "AM/NS India",
+      "u"
+     ]
+    ]
    },
    {
     "baslik": "Shyam Metalics Announces Rs 1,800 Crore Capex for ERW Pipe and Cold Rolling Mill Expansion",
@@ -45,7 +67,13 @@
     "tarih": "2026-12-21",
     "ulke": "Hindistan",
     "url": "https://www.business-standard.com/companies/news/shyam-metalics-rs-1800-crore-investment-pipe-steel-facilities-126122100298_1.html",
-    "cumle": "Shyam Metalics, ERW boru ve soğuk haddehane genişletmesi için 1.800 crore rupi tutarında yatırım yapacağını açıkladı."
+    "cumle": "Shyam Metalics, 1.800 crore rupi yatırımla Nellore'de yıllık 0,7 milyon tonluk soğuk haddehane kompleksi ve iki eyalette ERW boru tesisleri kuracağını açıkladı.",
+    "firmalar": [
+     [
+      "Shyam Metalics",
+      "u"
+     ]
+    ]
    },
    {
     "baslik": "Hoa Phat Steel fabrikasını genişleterek galvanizli çelik sac üretim kapasitesini yılda 650.000 tona çıkardı.",
@@ -54,8 +82,14 @@
     "asama": "Belirsiz",
     "tarih": "2026-12-18",
     "ulke": "Vietnam",
-    "url": "https://www.vietnam.vn/tr/ton-hoa-phat-mo-rong-nha-may-nang-cong-suat-ton-ma-len-650-000-tan-nam",
-    "cumle": "Hoa Phat, galvanizli çelik sac kapasitesini yıllık 650.000 tona çıkarmayı planlıyor; yeni hatlar Nisan 2027'de devreye girecek."
+    "url": "https://gmk.center/en/news/vietnam-s-hoa-phat-to-invest-92-million-in-expanding-coated-steel-production/",
+    "cumle": "Hoa Phat, kaplamalı çelik kapasitesini yıllık 400.000 tondan 650.000 tona çıkarmak için yaklaşık 92 milyon dolar yatırım yapacak; yeni soğuk hadde, kaplama ve boya hatları Nisan 2027'de devreye girecek.",
+    "firmalar": [
+     [
+      "Hoa Phat",
+      "u"
+     ]
+    ]
    },
    {
     "baslik": "Trasteel",
@@ -65,7 +99,13 @@
     "tarih": "2026-12-09",
     "ulke": "Italya",
     "url": "https://gmk.center/en/news/trasteel-to-invest-e140-million-in-restarting-magona-plant/",
-    "cumle": "Trasteel, İtalya'nın Piombino kentindeki Magona tesisini yeniden çalıştırmak ve geliştirmek için yaklaşık 140 milyon € yatırım planını açıkladı; tesisin asitleme, hadde, galvaniz ve boya hatları 23 Kasım'da yeniden üretime başladı."
+    "cumle": "Trasteel, İtalya'nın Piombino kentindeki Magona tesisini yeniden çalıştırmak ve geliştirmek için yaklaşık 140 milyon € yatırım planını açıkladı; tesisin asitleme, hadde, galvaniz ve boya hatları 23 Kasım'da yeniden üretime başladı.",
+    "firmalar": [
+     [
+      "Trasteel",
+      "u"
+     ]
+    ]
    }
   ],
   "teknoloji": [
@@ -76,7 +116,7 @@
    "Hindistan iç piyasasında sıcak bobin fiyatları yatay seyrederken soğuk haddelenmiş bobin fiyatlarında gevşeme görüldü.",
    "Tayvanlı alıcılar, olası ön anti-damping kararı öncesinde Çin menşeli soğuk haddelenmiş çelik sevkiyatlarını hızlandırmaya çalışıyor."
   ],
-  "duzeltme": "Hoa Phat: 650.000 tona çıkış gerçekleşmedi, plandır; yeni hatlar Nisan 2027'de devreye girecek (GMK Center, 18.12.2026)."
+  "duzeltme": "Hoa Phat: 650.000 ton gerçekleşmiş değil, Nisan 2027 hedefidir."
  },
  {
   "donem": "2026-W51",
@@ -92,29 +132,31 @@
     "hat": "Elektrik celigi hatti",
     "asama": "Ilk urun",
     "tarih": "2026-12-14",
-    "ulke": "BAE",
+    "ulke": "Cin",
     "url": "https://mesteel.com/news/sanbaos-fujian-kunbao-starts-production-at-new-silicon-steel-cold-mill",
-    "cumle": "Sanbao bünyesindeki Fujian Kunbao, yeni silisli çelik soğuk haddehanesinde üretime başladı."
-   },
-   {
-    "baslik": "Jailaxmi, Hindistan’da yeni haddehanesini devreye aldı",
-    "firma": "Jailaxmi",
-    "hat": "Soguk hadde",
-    "asama": "Ilk urun",
-    "tarih": "2026-12-07",
-    "ulke": "",
-    "url": "https://www.steelradar.com/haber/jailaxmi-hindistanda-yeni-haddehanesini-devreye-aldi/",
-    "cumle": "Jailaxmi, Hindistan'daki yeni soğuk haddehanesini devreye aldı."
+    "cumle": "Sanbao bünyesindeki Fujian Kunbao, yeni silisli çelik soğuk haddehanesinde üretime başladı.",
+    "firmalar": [
+     [
+      "Sanbao / Fujian Kunbao",
+      "u"
+     ]
+    ]
    },
    {
     "baslik": "Outokumpu halts investment in new annealing/pickling line",
     "firma": "Outokumpu",
     "hat": "Asitleme hatti",
-    "asama": "Sozlesme",
+    "asama": "Belirsiz",
     "tarih": "2026-12-11",
-    "ulke": "",
-    "url": "https://www.kallanish.com/en/news/steel/market-reports/article-details/outokumpu-halts-investment-in-new-annealingpickling-line-1226/",
-    "cumle": "Outokumpu, yeni tavlama ve asitleme hattı yatırımını durdurma kararı aldı."
+    "ulke": "Finlandiya",
+    "url": "https://gmk.center/en/news/outokumpu-puts-on-hold-investment-in-new-annealing-and-pickling-line-in-tornio/",
+    "cumle": "Outokumpu, Finlandiya'nın Tornio kentinde planladığı yaklaşık 200 milyon €'luk yeni tavlama ve asitleme hattı yatırımını ikinci bir duyuruya kadar askıya aldı; mevcut hattın iyileştirilmesi değerlendiriliyor.",
+    "firmalar": [
+     [
+      "Outokumpu",
+      "u"
+     ]
+    ]
    }
   ],
   "teknoloji": [
@@ -123,7 +165,8 @@
   "piyasa": [
    "Hindistan'da kaplamalı yassı çelik fiyatları, zayıf talep nedeniyle haftalık bazda ton başına 800 rupiye varan gerileme kaydetti.",
    "[Mexico Issues Final Ruling on Sunset Review of Anti-Dumping Duties on Cold-Rolled Steel Sheet from China]"
-  ]
+  ],
+  "duzeltme": "Jailaxmi haberi çıkarıldı: açılan tesis soğuk haddehane değil, çubuk haddehanesidir (SteelOrbis, 7 Aralık 2026). Outokumpu yatırımı iptal edilmedi, askıya alındı; abonelik istemeyen kaynak kondu."
  },
  {
   "donem": "2026-W50",
@@ -139,9 +182,15 @@
     "hat": "Soguk hadde",
     "asama": "Belirsiz",
     "tarih": "2026-11-30",
-    "ulke": "",
+    "ulke": "Hindistan",
     "url": "https://news.metal.com/en/newscontent/TGBLKN7EYTRXOA42IQM6SPAD6SCN5VK6RFTPI6A-krishca-outlines-tamil-nadu-cold-rolling-expansion-vajra-alloys-plans-special-steel-facility",
-    "cumle": "Krishca, Tamil Nadu'daki soğuk haddeleme kapasitesini artırma planlarını duyururken, Vajra Alloys özel çelik tesisi kurmayı planlıyor."
+    "cumle": "Krishca, Tamil Nadu'daki soğuk hadde kompleksini büyütmek için beş yılda 300 crore rupi (yaklaşık 32,6 milyon dolar) yatırım planlıyor; iştiraki Vajra Alloys da özel çelik tesisi için mutabakat imzaladı.",
+    "firmalar": [
+     [
+      "Krishca",
+      "u"
+     ]
+    ]
    },
    {
     "baslik": "BMW Industries starts colour-coated steel line at Bokaro",
@@ -149,9 +198,15 @@
     "hat": "Boyama hatti (CCL)",
     "asama": "Belirsiz",
     "tarih": "2026-10-13",
-    "ulke": "",
+    "ulke": "Hindistan",
     "url": "https://propnewstime.com/latestnewsstories/MzgxOTI=/bmw-industries-starts-colour-coated-steel-line-at-bokaro",
-    "cumle": "BMW Industries, Bokaro tesisinde boyalı sac hattını devreye soktu."
+    "cumle": "BMW Industries, Bokaro tesisinde boyalı sac hattını devreye soktu.",
+    "firmalar": [
+     [
+      "BMW Industries",
+      "u"
+     ]
+    ]
    },
    {
     "baslik": "Gopani Industries Successfully Rolls First Prime Coil from New Cold Rolling Mill",
@@ -161,7 +216,14 @@
     "tarih": "2026-10-05",
     "ulke": "Hindistan",
     "url": "https://tubepipeindia.com/gopani-industries-successfully/",
-    "cumle": "Gopani Industries, yeni soğuk haddehanesinde ilk kaliteli rulo sac üretimini başarıyla gerçekleştirdi."
+    "tekrar": "2026/46",
+    "cumle": "Gopani Industries, yeni soğuk haddehanesinde ilk kaliteli rulo sac üretimini başarıyla gerçekleştirdi.",
+    "firmalar": [
+     [
+      "Gopani Industries",
+      "u"
+     ]
+    ]
    }
   ],
   "teknoloji": [
@@ -184,21 +246,37 @@
     "baslik": "Euro-Mit Staal completes factory acceptance test for FIMIGroup electrical steel slitting line",
     "firma": "Euro-Mit Staal",
     "hat": "Elektrik celigi hatti",
-    "asama": "Sozlesme",
+    "asama": "Test",
     "tarih": "2026-11-25",
-    "ulke": "Italya",
+    "ulke": "Hollanda",
     "url": "https://eurometal.net/euro-mit-staal-completes-factory-acceptance-test-for-fimigroup-electrical-steel-slitting-line/",
-    "cumle": "Euro-Mit Staal, FIMI Group'un ürettiği elektrik çeliği dilme hattının fabrika kabul testini tamamladı."
+    "cumle": "Euro-Mit Staal, FIMI Group'un ürettiği elektrik çeliği dilme hattının fabrika kabul testini tamamladı.",
+    "firmalar": [
+     [
+      "Euro-Mit Staal",
+      "u"
+     ],
+     [
+      "FIMI",
+      "e"
+     ]
+    ]
    },
    {
     "baslik": "Nam Kim Steel commissions flat steel processing complex in Ho Chi Minh City",
     "firma": "Nam Kim Steel",
-    "hat": "Belirsiz",
+    "hat": "Tandem soguk hadde (TCM)",
     "asama": "Ilk urun",
     "tarih": "2026-11-24",
-    "ulke": "Cin",
+    "ulke": "Vietnam",
     "url": "https://mesteel.com/news/nam-kim-steel-commissions-flat-steel-processing-complex-in-ho-chi-minh-city",
-    "cumle": "Nam Kim Steel, Ho Chi Minh kentindeki yassı çelik işleme kompleksini devreye aldı."
+    "cumle": "Nam Kim Steel, Ho Chi Minh'de yaklaşık 240 milyon dolarlık yassı çelik işleme kompleksini devreye aldı; kompleks 1,2 milyon ton/yıl asitleme-tandem soğuk hadde hattı ile sürekli tavlama ve kaplama hatlarını içeriyor.",
+    "firmalar": [
+     [
+      "Nam Kim Steel",
+      "u"
+     ]
+    ]
    }
   ],
   "teknoloji": [
@@ -208,7 +286,8 @@
    "Avrupa Birliği, Türk yassı çelik üreticilerine %3,0 ile %7,8 arasında değişen anti-damping vergileri getirdi.",
    "ArcelorMittal, artan enerji maliyetleri ve talepteki kademeli toparlanmayı gerekçe göstererek Avrupa pazarında rulo sac fiyatlarını artırdı.",
    "AB çelik ihracatı yılın ilk dokuz ayında %16,9 düşerken, en belirgin gerileme ABD ve Türkiye'ye yapılan yassı ürün sevkiyatlarında kaydedildi."
-  ]
+  ],
+  "duzeltme": "Euro-Mit Staal yeni sipariş vermedi, daha önce sipariş ettiği hattın fabrika kabul testini tamamladı. Tayland vergilerin süresini uzatmadı, kapsamını genişletti."
  },
  {
   "donem": "2026-W48",
@@ -224,9 +303,15 @@
     "hat": "Tandem soguk hadde (TCM)",
     "asama": "Modernizasyon",
     "tarih": "2026-11-19",
-    "ulke": "",
+    "ulke": "G. Kore",
     "url": "https://biz.heraldcorp.com/article/10943740",
-    "cumle": "KG Steel, Dangjin fabrikasındaki asitlemeli kombine soğuk haddehanenin (PLTCM) modernizasyon projesini yaklaşık 38 milyar won yatırımla tamamladı. Şirket, bu modernizasyonla 2 milyon tonun üzerinde üretim hacmine ulaşmayı hedefliyor."
+    "cumle": "KG Steel, Dangjin fabrikasındaki asitlemeli kombine soğuk haddehanenin (PLTCM) modernizasyon projesini yaklaşık 38 milyar won yatırımla tamamladı. Şirket, bu modernizasyonla 2 milyon tonun üzerinde üretim hacmine ulaşmayı hedefliyor.",
+    "firmalar": [
+     [
+      "KG Steel",
+      "u"
+     ]
+    ]
    },
    {
     "baslik": "Zhejiang Hengfeng hot tests cold rolling mill",
@@ -234,9 +319,15 @@
     "hat": "Soguk hadde",
     "asama": "Test",
     "tarih": "2026-11-12",
-    "ulke": "",
+    "ulke": "Cin",
     "url": "https://www.kallanish.com/en/news/steel/market-reports/article-details/zhejiang-hengfeng-hot-tests-cold-rolling-mill-1126/",
-    "cumle": "Zhejiang Hengfeng, soğuk haddehanesinde sıcak test süreçlerine başladı."
+    "cumle": "Zhejiang Hengfeng, soğuk haddehanesinde sıcak test süreçlerine başladı.",
+    "firmalar": [
+     [
+      "Zhejiang Hengfeng",
+      "u"
+     ]
+    ]
    },
    {
     "baslik": "SAIL's Bokaro steel mill develops NGO grade special steel for the first time",
@@ -244,19 +335,31 @@
     "hat": "Elektrik celigi hatti",
     "asama": "Teknoloji",
     "tarih": "2026-11-20",
-    "ulke": "",
+    "ulke": "Hindistan",
     "url": "https://www.steelorbis.com/steel-news/latest-news/sails-bokaro-steel-mill-develops-ngo-grade-special-steel-for-the-first-time-1492322.htm",
-    "cumle": "SAIL'in Bokaro çelik tesisi, ilk kez yönlendirilmemiş (NGO) kalitede özel elektrik çeliği geliştirdi."
+    "cumle": "SAIL'in Bokaro çelik tesisi, ilk kez yönlendirilmemiş (NGO) kalitede özel elektrik çeliği geliştirdi.",
+    "firmalar": [
+     [
+      "SAIL",
+      "u"
+     ]
+    ]
    },
    {
     "baslik": "AM/NS India Develops 2 Million Tonne Cold Rolling Facility at Hazira for Automotive Steel",
     "firma": "AM/NS India",
     "hat": "Soguk hadde",
     "asama": "Belirsiz",
-    "tarih": "2026-11-19",
+    "tarih": "2026-11-18",
     "ulke": "Hindistan",
-    "url": "https://www.newsx.com/nx-news/am-ns-india-develops-2-million-tonne-cold-rolling-facility-at-hazira-for-automotive-steel-293633/",
-    "cumle": "AM/NS India, Hazira tesisinde otomotiv çeliğine yönelik 2 milyon ton kapasiteli soğuk haddeleme tesisi geliştiriyor."
+    "url": "https://www.businesstoday.in/industry/story/arcelormittal-nippon-steel-india-targets-zero-imports-of-specialised-auto-steel-with-1-2-billion-hazira-investment-568140-2026-11-18",
+    "cumle": "AM/NS India, Hazira'daki 1–1,2 milyar dolarlık otomotiv çeliği kompleksini tamamen devreye almaya yaklaştı; kompleks yıllık 2 milyon tonluk asitleme-tandem soğuk hadde hattını da içeriyor.",
+    "firmalar": [
+     [
+      "AM/NS India",
+      "u"
+     ]
+    ]
    },
    {
     "baslik": "JTL Industries Advances Maharashtra Expansion with Successful Pickling Line Trial and GP Line Testing",
@@ -264,9 +367,16 @@
     "hat": "Asitleme hatti",
     "asama": "Belirsiz",
     "tarih": "2026-11-11",
-    "ulke": "",
+    "ulke": "Hindistan",
     "url": "https://themachinemaker.com/news/jtl-industries-advances-maharashtra-expansion-with-successful-pickling-line-trial-and-gp-line-testing/",
-    "cumle": "JTL Industries, Maharashtra'daki genişleme projesi kapsamında asitleme hattı denemelerini ve galvanizli sac (GP) hattı testlerini yürütüyor."
+    "cumle": "JTL Industries, Maharashtra tesisinde asitleme hattının sıcak denemesini tamamladı ve galvaniz (GP) hattında soğuk denemelere başladı.",
+    "tekrar": "2026/47",
+    "firmalar": [
+     [
+      "JTL Industries",
+      "u"
+     ]
+    ]
    }
   ],
   "teknoloji": [
@@ -275,7 +385,8 @@
   "piyasa": [
    "Avrupa Komisyonu'nun Hindistan menşeli soğuk haddelenmiş rulo (CRC) anti-damping soruşturmasındaki yeni yaklaşımının sistemik etkiler yaratabileceği belirtiliyor.",
    "Vietnam, Çin ve Güney Kore menşeli galvanizli çeliğe uygulanan anti-damping vergilerine ilişkin ürün kapsamı inceleme talebini kabul etti."
-  ]
+  ],
+  "duzeltme": "AM/NS India haberinin kaynağı açılmıyordu, çalışan bir kaynakla değiştirildi."
  },
  {
   "donem": "2026-W47",
@@ -293,7 +404,13 @@
     "tarih": "2026-11-12",
     "ulke": "Hindistan",
     "url": "https://tubepipeindia.com/jtl-industries-5/",
-    "cumle": "JTL Industries, Maharashtra'daki genişleme yatırımında asitleme ve galvaniz (GP) hattı denemelerine geçti."
+    "cumle": "JTL Industries, Maharashtra tesisinde asitleme hattının sıcak denemesini tamamladı ve galvaniz (GP) hattında soğuk denemelere başladı.",
+    "firmalar": [
+     [
+      "JTL Industries",
+      "u"
+     ]
+    ]
    }
   ],
   "teknoloji": [],
@@ -313,9 +430,19 @@
     "hat": "Galvaniz hatti (CGL)",
     "asama": "Ilk urun",
     "tarih": "2026-11-06",
-    "ulke": "",
-    "url": "https://news.metal.com/newscontent/104207760-nucor-primetals-produce-first-prime-coil-on-new-galvanizing-line-in-south-carolina",
-    "cumle": "Nucor, Güney Carolina'daki yeni galvaniz hattında Primetals ile ilk birinci kalite bobini üretti."
+    "ulke": "ABD",
+    "url": "https://news.metal.com/en/newscontent/104207760-nucor-primetals-produce-first-prime-coil-on-new-galvanizing-line-in-south-carolina",
+    "cumle": "Nucor, Güney Carolina'daki yeni galvaniz hattında Primetals ile ilk birinci kalite bobini üretti.",
+    "firmalar": [
+     [
+      "Nucor",
+      "u"
+     ],
+     [
+      "Primetals",
+      "e"
+     ]
+    ]
    },
    {
     "baslik": "Man-less entry section and centralized control of the tandem cold mill at Tata Steel Ijmuiden",
@@ -323,9 +450,19 @@
     "hat": "Tandem soguk hadde (TCM)",
     "asama": "Belirsiz",
     "tarih": "2026-11-09",
-    "ulke": "",
+    "ulke": "Hollanda",
     "url": "https://www.sms-group.com/de-de/insights/all-insights/man-less-entry-section-and-centralized-control-of-the-tandem-cold-mill-at-tata-steel-ijmuiden",
-    "cumle": "Tata Steel Ijmuiden, tandem soğuk haddehanesinde operatörsüz giriş bölümü ve merkezi kontrol sistemi kuruyor."
+    "cumle": "SMS group, Tata Steel IJmuiden'in tandem soğuk haddehanesindeki operatörsüz giriş bölümü ve merkezi kontrol uygulamasını anlattı.",
+    "firmalar": [
+     [
+      "Tata Steel",
+      "u"
+     ],
+     [
+      "SMS group",
+      "e"
+     ]
+    ]
    },
    {
     "baslik": "Tata Steel launches pre-painted steel Colorcoat in India",
@@ -335,7 +472,13 @@
     "tarih": "2026-10-16",
     "ulke": "Hindistan",
     "url": "https://www.thehindubusinessline.com/companies/tata-steel-launches-pre-painted-steel-colorcoat-in-india/article71567926.ece",
-    "cumle": "Tata Steel, Hindistan pazarında Colorcoat markalı boyalı yassı çelik ürünlerinin lansmanını gerçekleştirdi."
+    "cumle": "Tata Steel, Hindistan pazarında Colorcoat markalı boyalı yassı çelik ürünlerinin lansmanını gerçekleştirdi.",
+    "firmalar": [
+     [
+      "Tata Steel",
+      "u"
+     ]
+    ]
    },
    {
     "baslik": "IMS expands its portfolio with force transducers for precise force measurement under demanding conditions in hot and cold rolling mills",
@@ -343,9 +486,15 @@
     "hat": "Soguk hadde",
     "asama": "Sozlesme",
     "tarih": "2026-10-06",
-    "ulke": "",
+    "ulke": "Almanya",
     "url": "https://www.ims-gmbh.de/en/2026/10/06/ims-expands-its-portfolio-with-force-transducers-forprecise-force-measurement-under-demandingconditions-in-hot-and-cold-rolling-mills/",
-    "cumle": "IMS Messsysteme, sıcak ve soğuk haddehanelerin zorlu koşullarında hassas kuvvet ölçümü yapan dönüştürücüleri ürün yelpazesine ekledi."
+    "cumle": "IMS Messsysteme, sıcak ve soğuk haddehanelerin zorlu koşullarında hassas kuvvet ölçümü yapan dönüştürücüleri ürün yelpazesine ekledi.",
+    "firmalar": [
+     [
+      "IMS Messsysteme",
+      "e"
+     ]
+    ]
    },
    {
     "baslik": "Gopani Industries Successfully Rolls First Prime Coil from New Cold Rolling Mill",
@@ -355,7 +504,13 @@
     "tarih": "2026-10-05",
     "ulke": "Hindistan",
     "url": "https://tubepipeindia.com/gopani-industries-successfully/",
-    "cumle": "Gopani Industries, yeni soğuk haddehanesinde ilk birinci kalite bobini üretti."
+    "cumle": "Gopani Industries, yeni soğuk haddehanesinde ilk birinci kalite bobini üretti.",
+    "firmalar": [
+     [
+      "Gopani Industries",
+      "u"
+     ]
+    ]
    }
   ],
   "teknoloji": [],
@@ -375,9 +530,19 @@
     "hat": "Galvaniz hatti (CGL)",
     "asama": "Ilk urun",
     "tarih": "2026-10-13",
-    "ulke": "",
+    "ulke": "Avustralya",
     "url": "https://www.andritz.com/newsroom-en/metals/2026-10-13-bluescope-group",
-    "cumle": "ANDRITZ'in BlueScope Steel'e kurduğu sürekli galvaniz hattı ilk galvanizli bobini üretti."
+    "cumle": "ANDRITZ'in BlueScope Steel'e kurduğu sürekli galvaniz hattı ilk galvanizli bobini üretti.",
+    "firmalar": [
+     [
+      "BlueScope",
+      "u"
+     ],
+     [
+      "ANDRITZ",
+      "e"
+     ]
+    ]
    },
    {
     "baslik": "Jindal India Commissions Revamped Galvanising Line, Boosts Capacity",
@@ -387,7 +552,13 @@
     "tarih": "2026-10-27",
     "ulke": "Hindistan",
     "url": "https://money.rediff.com/news/market/jindal-india-commissions-revamped-galvanising-line-boosts-capacity/56985120261027",
-    "cumle": "Jindal India, yenilenen galvanizleme hattında ilk üretimi gerçekleştirerek tesis kapasitesini artırdı."
+    "cumle": "Jindal India, Ranihati'deki 5 numaralı galvaniz hattını 50 crore rupiye yeniledi; hattın kapasitesi %51 artarak günde 889 tona çıktı.",
+    "firmalar": [
+     [
+      "Jindal India",
+      "u"
+     ]
+    ]
    },
    {
     "baslik": "Red Bud Industries Installs Cut-to-Length Line at McNeilus Steel’s Tennessee Facility",
@@ -397,17 +568,33 @@
     "tarih": "2026-10-26",
     "ulke": "ABD",
     "url": "https://themachinemaker.com/news/red-bud-industries-installs-cut-to-length-line-at-mcneilus-steels-tennessee-facility/",
-    "cumle": "Red Bud Industries, McNeilus Steel'in Tennessee tesisine boy kesme hattı kurdu."
+    "cumle": "Red Bud Industries, McNeilus Steel'in Tennessee tesisine boy kesme hattı kurdu.",
+    "firmalar": [
+     [
+      "Red Bud Industries",
+      "e"
+     ]
+    ]
    },
    {
     "baslik": "Fives upgrades Hyundai Steel's galvanising line",
     "firma": "Fives / Hyundai Steel",
     "hat": "Galvaniz hatti (CGL)",
     "asama": "Modernizasyon",
-    "tarih": "2026-10-13",
-    "ulke": "",
-    "url": "https://www.kallanish.com/en/news/steel/market-reports/article-details/fives-upgrades-hyundai-steels-galvanising-line-0926/",
-    "cumle": "Fives, Hyundai Steel'in galvaniz hattını modernize ediyor."
+    "tarih": "2026-09-16",
+    "ulke": "G. Kore",
+    "url": "https://www.fivesgroup.com/newspress/detail-view/fives-enhances-hyundai-steels-gen3-steel-production",
+    "cumle": "Fives, Hyundai Steel'in Dangjin tesisindeki sürekli tavlama ve galvaniz hattının modernizasyonunu tamamladı; hatta yeni soğutma sistemi, 4 MW indüksiyon ısıtıcı ve dijital ısıl kontrol eklendi.",
+    "firmalar": [
+     [
+      "Hyundai Steel",
+      "u"
+     ],
+     [
+      "Fives",
+      "e"
+     ]
+    ]
    },
    {
     "baslik": "Tenova supplies processing lines for JSW JFE’s electrical steel plant in India",
@@ -417,11 +604,22 @@
     "tarih": "2026-10-20",
     "ulke": "Hindistan",
     "url": "https://www.yieh.com/en/News/tenova-supplies-processing-lines-for-jsw-jfes-electrical-steel-plant-in-india/163027",
-    "cumle": "Tenova, JSW JFE'nin Hindistan'daki elektrik çeliği tesisine proses hatları tedarik ediyor."
+    "cumle": "Tenova, JSW JFE'nin Hindistan'daki elektrik çeliği tesisine proses hatları tedarik ediyor.",
+    "firmalar": [
+     [
+      "JSW",
+      "u"
+     ],
+     [
+      "Tenova",
+      "e"
+     ]
+    ]
    }
   ],
   "teknoloji": [],
-  "piyasa": []
+  "piyasa": [],
+  "duzeltme": "Fives / Hyundai Steel haberinin tarihi (16 Eylül 2026) ve kaynağı düzeltildi."
  },
  {
   "donem": "2026-W36",
@@ -436,10 +634,16 @@
     "firma": "ArcelorMittal",
     "hat": "Soguk hadde + kaplama hatti",
     "asama": "Belirsiz",
-    "tarih": "2026-08-31",
+    "tarih": "2026-09-01",
     "ulke": "Brezilya",
-    "url": "https://news.mesteel.com/arcelormittal-approves-tubarao-flat-steel-expansion/",
-    "cumle": "ArcelorMittal, Brezilya'daki Tubarão tesisinde yassı çelik genişleme yatırımını onayladı; proje yeni bir soğuk hadde hattı ile sürekli kaplama hattını kapsıyor ve otomotiv, beyaz eşya ve inşaat için yüksek katma değerli soğuk haddelenmiş ürün kapasitesini hedefliyor."
+    "url": "https://www.steelorbis.com/steel-news/latest-news/arcelormittal-brasil-to-invest-in-new-cold-rolling-mill-and-coating-lines-1474267.htm",
+    "cumle": "ArcelorMittal, Brezilya'daki Tubarão tesisine 740–925 milyon dolarlık yeni soğuk haddehane ve sürekli kaplama hattı yatırımını onayladı; kaplama hattı yıllık 560.000 ton olacak, üretim 2030'un ilk yarısında başlayacak.",
+    "firmalar": [
+     [
+      "ArcelorMittal",
+      "u"
+     ]
+    ]
    },
    {
     "baslik": "U. S. Steel Announces Plans to Restart Gary Tin Mill",
@@ -448,12 +652,19 @@
     "asama": "Belirsiz",
     "tarih": "2026-04-16",
     "ulke": "ABD",
-    "url": "https://www.ussteel.com:443/media/newsroom/-/blogs/u-s-steel-announces-plans-to-restart-gary-tin-mill?_com_liferay_blogs_web_portlet_BlogsPortlet_redirect=https%3A%2F%2Fwww.ussteel.com%3A443%2Fmedia%2Fnewsroom%3Fp_p_id%3Dcom_liferay_blogs_web_portlet_BlogsPortlet%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_blogs_web_portlet_BlogsPortlet_cur%3D1%26_com_liferay_blogs_web_portlet_BlogsPortlet_delta%3D20",
-    "cumle": "U. S. Steel, Indiana'daki Gary tesisinde teneke hattını yeniden devreye alma planını açıkladı; şirket yerli teneke talebine karşılık vermeyi gerekçe gösteriyor."
+    "url": "https://www.ussteel.com/media/newsroom/-/blogs/u-s-steel-announces-plans-to-restart-gary-tin-mill?_com_liferay_blogs_web_portlet_BlogsPortlet_redirect=https%3A%2F%2Fwww.ussteel.com%3A443%2Fmedia%2Fnewsroom%3Fp_p_id%3Dcom_liferay_blogs_web_portlet_BlogsPortlet%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_blogs_web_portlet_BlogsPortlet_cur%3D1%26_com_liferay_blogs_web_portlet_BlogsPortlet_delta%3D20",
+    "cumle": "U. S. Steel, Indiana'daki Gary teneke tesisini yeniden açmayı planladığını duyurdu; karar uzun vadeli müşteri talebine ve pazar koşullarına bağlı.",
+    "firmalar": [
+     [
+      "U. S. Steel",
+      "u"
+     ]
+    ]
    }
   ],
   "teknoloji": [],
-  "piyasa": []
+  "piyasa": [],
+  "duzeltme": "ArcelorMittal haberinin kaynak sayfası kaldırılmıştı, çalışan bir kaynakla değiştirildi."
  },
  {
   "donem": "2026-W35",
@@ -471,7 +682,17 @@
     "tarih": "2026-08-25",
     "ulke": "Hindistan",
     "url": "https://www.andritz.com/newsroom-en/metals/2026-08-25-jsw-steel-group",
-    "cumle": "JSW Steel, Hindistan'daki tesisi için ANDRITZ'e sürekli galvaniz hattı siparişi verdi; hat, otomotiv sanayisinin talep ettiği yüksek mukavemetli kaplamalı sacları üretecek."
+    "cumle": "JSW Steel, Hindistan'daki tesisi için ANDRITZ'e sürekli galvaniz hattı siparişi verdi; hat, otomotiv sanayisinin talep ettiği yüksek mukavemetli kaplamalı sacları üretecek.",
+    "firmalar": [
+     [
+      "JSW",
+      "u"
+     ],
+     [
+      "ANDRITZ",
+      "e"
+     ]
+    ]
    },
    {
     "baslik": "Fives supplies technologies for Xinyu's new electrical steel facility",
@@ -481,17 +702,37 @@
     "tarih": "2026-08-28",
     "ulke": "Çin",
     "url": "https://www.steelorbis.com/steel-news/latest-news/fives-supplies-technologies-for-xinyus-new-electrical-steel-facility-1473583.htm",
-    "cumle": "Fives, Çin'de Xinyu'nun yeni elektrik çeliği tesisine hat teknolojisi sağlayacak; şirketin bu alandaki referansları arasında ince yönsüz silisyum çeliği için soğuk hadde ve tavlama-kaplama hatları bulunuyor."
+    "cumle": "Fives, Çinli Xinyu'nun yeni açılan ve yıllık 250.000 ton yönsüz elektrik çeliği üretecek tesisine ana proses teknolojilerini sağladı.",
+    "firmalar": [
+     [
+      "Xinyu",
+      "u"
+     ],
+     [
+      "Fives",
+      "e"
+     ]
+    ]
    },
    {
     "baslik": "三宝集团SACL3#新能源高牌号无取向硅钢退火炉顺利投产",
-    "firma": "Sanbao Grubu",
+    "firma": "Sanbao / Fujian Kunbao",
     "hat": "Elektrik celigi hatti",
     "asama": "Ilk urun",
     "tarih": "2026-08-26",
     "ulke": "Çin",
     "url": "https://factory.mysteel.com/a/26082617/6E2F124F6AC1DDCB.html",
-    "cumle": "Sanbao Grubu, yeni enerji uygulamaları için yüksek kaliteli yönsüz silisyum çeliği üreten SACL 3 numaralı tavlama fırınını sorunsuz biçimde devreye aldı."
+    "cumle": "Sanbao Grubu'nun Fujian Kunbao tesisindeki 3 numaralı yönsüz elektrik çeliği tavlama-kaplama hattı ilk bobinini üretti; fırını Tenova sağladı.",
+    "firmalar": [
+     [
+      "Sanbao / Fujian Kunbao",
+      "u"
+     ],
+     [
+      "Tenova",
+      "e"
+     ]
+    ]
    },
    {
     "baslik": "Roofings Unveils $125m Steel Mill, Doubles Cold-Rolled Capacity to 300,000 Tonnes",
@@ -501,7 +742,17 @@
     "tarih": "2026-08-25",
     "ulke": "Uganda",
     "url": "https://softpower.ug/roofings-unveils-125m-steel-mill-doubles-cold-rolled-capacity-to-300000-tonnes/",
-    "cumle": "Uganda'da Roofings Group, Danieli yapımı soğuk haddeleme kompleksinin dördüncü fazını 125 milyon dolara devreye aldı; 150 bin ton ilave kapasiteyle toplam soğuk hadde kapasitesi 300 bin tona çıktı, tesis soğuk hadde, galvaniz ve boyama hatlarını Level 2 otomasyonla birlikte barındırıyor."
+    "cumle": "Uganda'da Roofings Group, Danieli yapımı soğuk haddeleme kompleksinin dördüncü fazını 125 milyon dolara devreye aldı; 150 bin ton ilave kapasiteyle toplam soğuk hadde kapasitesi 300 bin tona çıktı, tesis soğuk hadde, galvaniz ve boyama hatlarını Level 2 otomasyonla birlikte barındırıyor.",
+    "firmalar": [
+     [
+      "Roofings",
+      "u"
+     ],
+     [
+      "Danieli",
+      "e"
+     ]
+    ]
    },
    {
     "baslik": "KG Steel selects Primetals for Dangjin PLTCM upgrade and capacity expansion",
@@ -511,7 +762,17 @@
     "tarih": "2026-08-11",
     "ulke": "G. Kore",
     "url": "https://www.steelorbis.com/steel-news/latest-news/kg-steel-selects-primetals-for-dangjin-pltcm-upgrade-and-capacity-expansion-1470187.htm",
-    "cumle": "KG Steel, Dangjin tesisindeki asitleme-tandem soğuk hadde hattının (PLTCM) otomasyon yenilemesi ve kapasite artışı için Primetals Technologies'i seçti; 18 aylık proje yapay zekâ destekli proses modellerini kapsıyor."
+    "cumle": "KG Steel, Dangjin tesisindeki asitleme-tandem soğuk hadde hattının (PLTCM) otomasyon yenilemesi ve kapasite artışı için Primetals Technologies'i seçti; 18 aylık proje yapay zekâ destekli proses modellerini kapsıyor.",
+    "firmalar": [
+     [
+      "KG Steel",
+      "u"
+     ],
+     [
+      "Primetals",
+      "e"
+     ]
+    ]
    },
    {
     "baslik": "TOSYALI ALGÉRİE, SOĞUK HADDELEME KOMPLEKSİNDE İLK ÜRETİMİ YAPTI",
@@ -521,11 +782,18 @@
     "tarih": "2026-07-29",
     "ulke": "Cezayir",
     "url": "https://www.steelturk.com.tr/tosyali-algérie-soguk-haddeleme-kompleksinde-ilk-uretimi-yapti/",
-    "cumle": "Tosyalı Algérie, Cezayir'deki soğuk haddeleme kompleksinde ilk üretimi gerçekleştirdi."
+    "cumle": "Tosyalı Algérie, Cezayir'deki soğuk haddeleme kompleksinde ilk üretimi gerçekleştirdi.",
+    "firmalar": [
+     [
+      "Tosyalı",
+      "u"
+     ]
+    ]
    }
   ],
   "teknoloji": [],
-  "piyasa": []
+  "piyasa": [],
+  "duzeltme": "Fives / Xinyu: teknolojiler sağlandı ve tesis açıldı; ilk metin bunu gelecek zamanla yazmıştı."
  },
  {
   "donem": "2026-W34",
@@ -543,7 +811,13 @@
     "tarih": "2026-08-17",
     "ulke": "Hindistan",
     "url": "https://www.steelorbis.com/steel-news/latest-news/indias-jindal-stainless-limited-to-invest-94-million-to-ramp-up-cold-rolling-capacity-1471127.htm",
-    "cumle": "Jindal Stainless, soğuk hadde kapasitesini yılda 2,05 milyon tondan 2,67 milyon tona çıkarmak için yaklaşık 94 milyon dolar (900 crore rupi) ayırdı; yatırım Hisar ve Kharagpur tesislerini ve Jajpur'da kurulacak yeni sıcak rulo tavlama-asitleme (HRAP) ile soğuk hadde hatlarını kapsıyor, 2027-28 mali yılında tamamlanması planlanıyor."
+    "cumle": "Jindal Stainless, soğuk hadde kapasitesini yılda 2,05 milyon tondan 2,67 milyon tona çıkarmak için yaklaşık 94 milyon dolar (900 crore rupi) ayırdı; yatırım Hisar ve Kharagpur tesislerini ve Jajpur'da kurulacak yeni sıcak rulo tavlama-asitleme (HRAP) ile soğuk hadde hatlarını kapsıyor, 2027-28 mali yılında tamamlanması planlanıyor.",
+    "firmalar": [
+     [
+      "Jindal Stainless",
+      "u"
+     ]
+    ]
    },
    {
     "baslik": "tk accelis announces milestone at Stuttgart steel service center",
@@ -553,7 +827,13 @@
     "tarih": "2026-08-05",
     "ulke": "Almanya",
     "url": "https://www.steelorbis.com/steel-news/latest-news/tk-accelis-announces-milestone-at-stuttgart-steel-service-center-1469079.htm",
-    "cumle": "thyssenkrupp'un servis merkezi kolu tk accelis Processing Europe, Stuttgart'ta genişlettiği merkezde yeni dilme hattında ilk 500 bobini işledi; 0,2-5,0 mm kalınlık aralığında çalışan ve elektrik çeliği şeridi işleyebilen hat ile dijital entegre paketleme hattının devreye girmesiyle tesisin yıllık işleme kapasitesi 350 bin tona çıktı."
+    "cumle": "thyssenkrupp'un servis merkezi kolu tk accelis Processing Europe, Stuttgart'ta genişlettiği merkezde yeni dilme hattında ilk 500 bobini işledi; 0,2-5,0 mm kalınlık aralığında çalışan ve elektrik çeliği şeridi işleyebilen hat ile dijital entegre paketleme hattının devreye girmesiyle tesisin yıllık işleme kapasitesi 350 bin tona çıktı.",
+    "firmalar": [
+     [
+      "thyssenkrupp",
+      "u"
+     ]
+    ]
    },
    {
     "baslik": "Hoa Binh and Pomina Steel partner on 1.2 million mt flat steel plant expansion",
@@ -563,7 +843,13 @@
     "tarih": "2026-08-05",
     "ulke": "Vietnam",
     "url": "https://www.steelorbis.com/steel-news/latest-news/hoa-binh-and-pomina-steel-partner-on-12-million-mt-flat-steel-plant-expansion-1469094.htm",
-    "cumle": "Vietnamlı müteahhit Hoa Binh Construction Group ile çelik üreticisi Pomina Steel, Phu My 1 Sanayi Parkı'ndaki tesisin ikinci fazı için mutabakat zaptı imzaladı; yaklaşık 40 bin metrekarelik alanda yılda 1,2 milyon ton yassı çelik üretimi hedefleniyor, inşaatın ekim başında başlaması planlanıyor."
+    "cumle": "Vietnamlı müteahhit Hoa Binh Construction Group ile çelik üreticisi Pomina Steel, Phu My 1 Sanayi Parkı'ndaki tesisin ikinci fazı için mutabakat zaptı imzaladı; yaklaşık 40 bin metrekarelik alanda yılda 1,2 milyon ton yassı çelik üretimi hedefleniyor, inşaatın ekim başında başlaması planlanıyor.",
+    "firmalar": [
+     [
+      "Pomina Steel",
+      "u"
+     ]
+    ]
    }
   ],
   "teknoloji": [],
