@@ -1,133 +1,162 @@
 <!doctype html>
 <html lang="tr"><head><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230f2a47%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2710%27 fill=%27%23b7c6d5%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%274%27 fill=%27%230f2a47%27 stroke=%27%23d4a24c%27 stroke-width=%272%27/%3E%3C/svg%3E"><meta charset="utf-8">
 <title>SoğukRadar arşivi</title>
-<meta name="claude:search" content="Archive of a weekly cold-rolling and strip-processing steel newsletter. Navy opening with a drawn steel coil, the latest issue's news beside it, then issues by month, a company index, a filter by processing line and a search box. Pick a company to see all its news, or a week to open that issue.">
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<meta name="description" content="Soğuk hadde ve nihai hatlar haftalık bülteninin bütün sayıları">
+<meta name="theme-color" content="#0b1d31">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1420);--ink:light-dark(#14202e,#e8edf3);--soft:light-dark(#526073,#a1afbf);--line:light-dark(#d5dce4,#25374b);--cell:light-dark(#eef1f5,#132335);--full:light-dark(#0f2a47,#d4a24c);--fullink:light-dark(#ffffff,#0f1a27);--link:light-dark(#0f4c86,#a9cdf2);--warn:light-dark(#fff3d9,#33280f)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin",Arial,sans-serif;overflow-x:clip}
-.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.in{max-width:1180px;margin:auto}
-h1,h2,h3,.mark{font-family:"Source Serif 4",Georgia,serif;font-weight:600;margin:0;text-wrap:balance}
-:focus-visible{outline:3px solid #d4a24c;outline-offset:3px}
-header{background:#0f2a47;color:#fff;overflow:hidden;position:relative}
-.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px;position:relative;z-index:1}
-.mark{font-size:25px}.mark i{color:#e2b566;font-weight:400}
-.nav a{color:#fff;font-weight:600;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:5px}
-.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center;min-height:min(500px,72vh);padding-block:8px 48px}
-.hero>div{position:relative;z-index:1}
-h1{font-size:clamp(34px,4.7vw,56px);line-height:1.05;max-width:13em}
-.hero p{color:#cbd7e4;font-size:17px;max-width:34em;margin:18px 0 26px}
-.go{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;background:#d4a24c;color:#0f1f33;font-weight:700;text-decoration:none;border-radius:4px}.go:hover{background:#e6bb6d}
-.coil{width:min(900px,62vw);margin-left:-4%;display:block;height:auto;max-width:none}
-main{padding-block:44px 72px}
-h2{font-size:clamp(24px,2.7vw,31px);line-height:1.15}
-section{margin-bottom:48px}
-.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 24px;margin-bottom:16px}
-#years{display:flex;gap:8px;flex-wrap:wrap}
-button,select{font:600 16px "Libre Franklin",Arial,sans-serif;min-height:44px;padding:0 18px;border:1px solid var(--soft);border-radius:4px;background:var(--bg);color:var(--ink);cursor:pointer}
-button[aria-pressed=true]{background:var(--full);border-color:var(--full);color:var(--fullink)}
-button:hover,select:hover{border-color:#d4a24c}
-#months{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px 32px}
-#months h3{font-size:20px;margin-bottom:8px}#months div div{display:flex;flex-wrap:wrap;gap:6px}
-#months a{min-width:52px;min-height:48px;padding:0 10px;border-radius:4px;background:var(--full);color:var(--fullink);font:600 20px "Source Serif 4",Georgia,serif;display:grid;place-content:center;text-decoration:none}#months a:hover{outline:3px solid #d4a24c}
-.firms{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 48px}.firms h3{font-size:20px;margin-bottom:10px}
-.firms div div{display:flex;flex-wrap:wrap;gap:8px}.firms button{padding:0 14px;font-weight:400;font-size:15px}#hep{margin-top:10px;font-weight:600;border-style:dashed}.firms button b{margin-left:7px;color:var(--soft)}.firms button[aria-pressed=true] b{color:inherit}
-label{display:block;font-weight:600;margin-bottom:6px}
-.bar{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:14px 18px;margin-bottom:14px}
-input,select{width:100%;min-height:50px;font:16px "Libre Franklin",Arial,sans-serif;padding:0 14px;border:1px solid var(--soft);border-radius:4px;background:var(--bg);color:var(--ink)}
-.st{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;min-height:44px;margin-bottom:10px}#n{margin:0;font-weight:600}
-article{border-top:1px solid var(--line);padding:30px 0;display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 40px}
-h3{font-size:42px;line-height:1}
-.d{color:var(--soft);font-size:15px;margin:6px 0 14px}
-.open{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:4px;background:var(--full);color:var(--fullink);font-weight:600;text-decoration:none}.open:hover{outline:3px solid #d4a24c}
-ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 36px}
-li{overflow-wrap:anywhere}li b{display:block;font:600 19px/1.25 "Source Serif 4",Georgia,serif;margin-bottom:3px}
-li span{display:block;color:var(--soft);font-size:14px;margin-top:3px}li a{color:var(--link);font-weight:600;display:inline-flex;align-items:center;min-height:36px;margin-right:18px}
-#list>ul{border-top:1px solid var(--line);padding-top:24px}
-.w{background:var(--warn);padding:10px 14px;border-radius:4px;margin:18px 0 0;font-size:15px}
-#more{margin:22px auto 0;display:block}
-footer{background:#0f2a47;color:#cbd7e4;padding-block:28px;font-size:15px}
-.nav div{display:flex;gap:6px 22px;flex-wrap:wrap}
-@media(max-width:860px){.hero{grid-template-columns:1fr;gap:4px;padding-block:4px 0;min-height:0}.coil{width:calc(100% + 5vw);margin:0 0 20px}.firms,ul{grid-template-columns:1fr}article{grid-template-columns:1fr;padding:26px 0}.art{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:6px 16px;margin-bottom:12px}.d{margin:4px 0 0}}
-@media(max-width:560px){.bar{grid-template-columns:1fr}.nav{padding-block:12px 6px;align-items:start}.nav div{gap:0 16px;justify-content:end}.firms div div{gap:6px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@view-transition{navigation:auto}
+@property --isik{syntax:'<angle>';inherits:true;initial-value:0deg}
+:root{color-scheme:light dark;--gece:#0b1d31;--gece2:#12304f;--altin:#e0ae55;--buz:#dfe9f3;--bg:light-dark(#fff,#081525);--ink:light-dark(#0e1b2a,#e9eff6);--soft:light-dark(#4d5f73,#9fb0c3);--line:light-dark(#cfd8e2,#22384f);--dol:light-dark(#0b1d31,#e0ae55);--dolyazi:light-dark(#fff,#0b1d31);--link:light-dark(#0b4f94,#a8d0f7);--uyari:light-dark(#fff2d6,#33280f);--akis:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}html{scroll-behavior:smooth;scroll-padding-top:78px;background:var(--gece)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+.band{padding-inline:max(5vw,16px,env(safe-area-inset-left,0px)) max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:auto}
+h1,h2,h3,p{margin:0}h1,h2,.gen{font-stretch:122%;font-weight:700;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(33px,4.6vw,62px);line-height:1.02}h2{font-size:clamp(26px,3.2vw,42px);line-height:1.08}
+a{color:inherit}:focus-visible{outline:3px solid var(--altin);outline-offset:3px;border-radius:4px}
+button,select,input{font:inherit;color:inherit}button{cursor:pointer}
+/* ust serit */
+.ust{position:sticky;top:0;z-index:20;background:#0b1d31;color:#fff;view-transition-name:ust}
+.ust .in{display:flex;align-items:center;justify-content:space-between;min-height:62px;gap:16px}
+.mark{min-height:44px;display:inline-flex;align-items:center;font-size:22px;font-weight:700;font-stretch:118%;text-decoration:none}.mark span{color:var(--altin)}
+nav{display:flex;gap:4px 22px}nav a{min-height:44px;display:inline-flex;align-items:center;text-decoration:none;font-weight:600;background:linear-gradient(var(--altin),var(--altin)) 0 82%/0 2px no-repeat;transition:background-size .35s var(--akis)}nav a:hover{background-size:100% 2px}
+.ust::after{content:"";position:absolute;inset:auto 0 0;height:3px;background:var(--altin);transform:scaleX(0);transform-origin:0 0}
+/* acilis: bobin alni = radar */
+.ac{background:radial-gradient(120% 90% at 78% 40%,#1b4167,#0b1d31 62%);color:#fff;overflow:clip;position:relative}
+.ac .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:32px;align-items:center;min-height:min(780px,calc(100svh - 62px));padding-block:28px 40px}
+.ac p.alt{color:#c3d2e1;font-size:17px;max-width:34em;margin:18px 0 26px}
+.go{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;background:var(--altin);color:#0b1d31;font-weight:700;text-decoration:none;border-radius:99px;transition:gap .35s var(--akis),background .2s}.go:hover{gap:18px;background:#f0c675}
+.kart{margin-top:34px;padding-top:20px;border-top:1px solid #35557a;min-height:206px;max-width:560px}
+.kart b{display:block;font-size:25px;line-height:1.15;font-stretch:112%;margin-bottom:6px}.kart small{display:block;font-size:14px;color:#a9bdd2;margin-bottom:6px}.kart div{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:6px}.kart a,.kart button{min-height:44px;display:inline-flex;align-items:center;font-weight:600;background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:5px;color:#fff}
+#oto{color:#a9bdd2}
+.radar{position:relative;width:min(100%,86svh);aspect-ratio:1;justify-self:end;container-type:inline-size}
+.yuz,.yuz::before,.yuz::after,.sup,.gobek{position:absolute;border-radius:50%}
+.yuz{inset:6.5%;background:repeating-radial-gradient(circle,#0000 0 .52cqw,#0a1c2f55 .56cqw .66cqw,#ffffff2e .72cqw .8cqw),conic-gradient(from var(--isik),#8ea6bd,#eef5fb 9%,#7f97af 21%,#3f5c79 34%,#a9bfd3 47%,#f4f9fd 57%,#7189a2 70%,#33506d 83%,#8ea6bd);box-shadow:0 3cqw 9cqw #020a14b0,inset 0 0 0 .35cqw #f3f8fc80;transition:--isik .9s var(--akis)}
+.yuz::before{content:"";inset:0;background:radial-gradient(circle at 34% 24%,#ffffff52,#0000 44%),radial-gradient(circle,#06132200 52%,#061322a8)}
+.yuz::after{content:"";inset:0;background:radial-gradient(circle,#0b1d3166,#0b1d3199)}
+.sup{inset:6.5%;background:conic-gradient(from 0deg,#e0ae5500 0 68%,#e0ae5530 84%,#ffe2a6cc 99.6%,#fff3d6 100%);animation:don 14s linear infinite;will-change:transform}
+.gobek{inset:41.5%;background:radial-gradient(circle at 60% 70%,#1a3a5a,#050f1b 70%);box-shadow:0 0 0 .7cqw var(--altin),inset 0 1.4cqw 3cqw #000b}
+@keyframes don{to{transform:rotate(1turn)}}
+.radar svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;font-size:22px;font-weight:600;font-stretch:108%}.radar svg text{fill:#dbe7f2}.radar svg line{stroke:#ffffff38;stroke-width:1.5}
+.nok{position:absolute;width:44px;height:44px;margin:-22px;border:0;background:none;padding:0;display:grid;place-items:center;z-index:1}
+.nok i{width:13px;height:13px;border-radius:50%;background:#e9f3fc;box-shadow:0 0 0 3px #0b1d31b3;transition:scale .3s var(--akis)}.nok.son i{width:19px;height:19px;background:var(--altin)}
+.nok::after{content:"";position:absolute;width:19px;height:19px;border-radius:50%;border:2px solid #ffe2a6;opacity:0;animation:yan 14s linear infinite;animation-delay:var(--g)}
+@keyframes yan{0%{opacity:.95;transform:scale(.8)}9%,100%{opacity:0;transform:scale(3.1)}}
+.nok:hover,.nok[aria-pressed=true]{z-index:3}.nok:hover i,.nok[aria-pressed=true] i{scale:1.55;box-shadow:0 0 0 3px #0b1d31,0 0 0 6px #fff}
+/* haftalar: celik serit */
+.haf{background:light-dark(#dfe7ef,#0e2238);padding-block:clamp(40px,6vw,76px)}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 24px;margin-bottom:24px}.row p{color:var(--soft);max-width:46em;margin-top:8px}
+.ok{display:flex;gap:8px}.ok button{width:50px;height:50px;border-radius:50%;border:2px solid var(--ink);background:none;font-size:21px;transition:background .2s,color .2s}.ok button:hover:not(:disabled){background:var(--ink);color:var(--bg)}.ok button:disabled{opacity:.3;cursor:default}
+.serit{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-block:6px 14px;scroll-padding-inline:max(5vw,16px)}.serit::-webkit-scrollbar{display:none}
+.serit::before,.serit::after{content:"";flex:none;width:max(5vw - 14px,2px,(100vw - 1240px)/2 - 14px)}
+.pl{flex:none;width:min(290px,76vw);min-height:330px;scroll-snap-align:start;border-radius:18px;padding:20px 22px;text-decoration:none;color:#0e1b2a;display:flex;flex-direction:column;position:relative;overflow:hidden;background:linear-gradient(155deg,#fbfdff,#b9c9d8 34%,#eef4f9 52%,#9fb3c6);background-size:210% 100%;transition:background-position .9s var(--akis),translate .45s var(--akis),box-shadow .45s}
+.pl:hover{background-position:100% 0;translate:0 -7px;box-shadow:0 22px 34px -18px #0b1d3199}.pl:first-of-type{background:linear-gradient(155deg,#17395c,#0b1d31);color:#fff}
+.no{font-size:92px;line-height:.86;font-weight:750;font-stretch:75%;letter-spacing:-.04em}.pl small{font-size:14px;margin:8px 0 auto;opacity:.86}.pl ul{margin:16px 0 0;padding:12px 0 0;border-top:1px solid;list-style:none;font-weight:600;line-height:1.35}.pl li{padding:2px 0}.pl li:last-child:not(:nth-child(-n+4)){opacity:.8;font-weight:400}
+/* firmalar */
+.fir{padding-block:clamp(44px,6vw,84px)}.bulut{display:flex;flex-wrap:wrap;gap:2px 26px;align-items:baseline}
+.bulut button{border:0;background:none;padding:4px 0;min-height:44px;font-size:calc(17px + var(--k)*clamp(9px,1.25vw,17px));line-height:1.1;font-stretch:112%;font-weight:650;letter-spacing:-.01em;color:var(--ink);background:linear-gradient(var(--altin),var(--altin)) 0 88%/0 .16em no-repeat;transition:background-size .4s var(--akis),opacity .3s}
+.bulut button:hover,.bulut button[aria-pressed=true]{background-size:100% .16em}.bulut.var button[aria-pressed=false]:not(:hover){opacity:.42}.bulut sup{font-size:14px;font-weight:500;margin-left:4px;color:var(--soft);letter-spacing:0}
+.bulut button.e{font-weight:400}
+/* haberler */
+.hab{padding-block:0 clamp(48px,7vw,96px)}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:14px;margin-bottom:12px}label{display:block;font-weight:600;margin-bottom:6px}
+input,select{width:100%;height:56px;padding:0 20px;border:2px solid var(--line);border-radius:99px;background:var(--bg);font-size:17px;transition:border-color .2s}input:hover,select:hover,input:focus{border-color:var(--ink)}
+.st{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;min-height:52px}#n{font-weight:600}.st button,#more{border:2px solid var(--ink);background:none;border-radius:99px;min-height:46px;padding:0 20px;font-weight:600;transition:background .2s,color .2s}.st button:hover,#more:hover{background:var(--ink);color:var(--bg)}
+#list{margin:0;padding:0;list-style:none;border-bottom:1px solid var(--line)}
+#list li{display:grid;grid-template-columns:120px minmax(0,.8fr) minmax(0,1.7fr) auto;gap:6px 28px;align-items:start;padding:22px 0;border-top:1px solid var(--line);position:relative}
+#list li::before{content:"";position:absolute;inset:-1px 0 0;border-top:3px solid var(--altin);transform:scaleX(0);transform-origin:0 0;transition:transform .5s var(--akis);pointer-events:none}#list li:hover::before{transform:none}
+#list b{font-size:21px;line-height:1.2;font-stretch:110%;overflow-wrap:anywhere}#list time,#list small{color:var(--soft);font-size:15px}#list small{display:block;margin-top:4px}
+#list div{display:flex;flex-direction:column;align-items:end}#list a{min-height:36px;display:inline-flex;align-items:center;font-weight:600;color:var(--link);text-underline-offset:4px;white-space:nowrap}
+#more{display:block;margin:28px auto 0}
+footer{background:var(--gece);color:#c3d2e1;padding-block:34px}
+/* gecisler */
+::view-transition-group(*){animation-duration:.5s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+::view-transition-old(root){animation:cik .28s ease both}::view-transition-new(root){animation:gir .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes cik{to{opacity:0;transform:scale(.985)}}@keyframes gir{from{opacity:0;transform:translateY(22px)}}
+@supports(animation-timeline:view()){
+.ust::after{animation:dolu linear both;animation-timeline:scroll()}@keyframes dolu{to{transform:none}}
+.radar{animation:sar linear both;animation-timeline:scroll();animation-range:0 90svh}@keyframes sar{to{transform:translateY(12%) scale(.84);opacity:.5}}
+.pl{animation:kay linear both;animation-timeline:view(inline);animation-range:entry 0 entry 100%}@keyframes kay{from{transform:perspective(900px) rotateY(-26deg) scale(.9);transform-origin:0 50%}}
+}
+@media(max-width:900px){.ac .in{grid-template-columns:minmax(0,1fr);gap:8px;padding-block:26px 30px;min-height:0}.radar{justify-self:center;margin:0;width:min(100%,620px);order:1}.kart{order:2;margin-top:8px}.sol{display:contents}.sol>div{order:0}.kart{min-height:190px;border:0;padding-top:0}
+#list li{grid-template-columns:minmax(0,1fr) auto;gap:4px 16px}#list time{grid-column:1/-1}#list p{grid-column:1/-1;order:3}#list div{flex-direction:row;gap:18px;order:4;grid-column:1/-1}#list b{grid-column:1/-1}}
+@media(max-width:560px){.bar{grid-template-columns:minmax(0,1fr)}nav{gap:0 15px;font-size:15px}.mark{font-size:19px}.nok i{width:10px;height:10px}.nok.son i{width:15px;height:15px}.radar svg{font-size:27px}.ok{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after,::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important;transition:none!important}}
 </style></head><body>
-<header class="band"><div class="in">
-<div class="nav"><span class="mark">Soğuk<i>Radar</i></span><div><a href="#sayilar">Sayılar</a><a href="#firmalar">Firmalar</a><a href="#ara">Ara</a></div></div>
-<div class="hero"><div><h1 id="ht">Soğuk haddenin haftalık bülteni</h1><p id="hp">Soğuk haddehane, galvaniz, tavlama ve nihai hatlardaki gelişmeler. Bütün sayılar yıla ve haftaya göre burada.</p><a class="go" id="last" href="#ara">Sayılara git</a></div>
-<svg class="coil" viewBox="50 10 900 480" role="img" aria-label="Açılan soğuk haddelenmiş çelik bobin"><defs>
-<radialGradient id="r" gradientUnits="userSpaceOnUse" cx="400" cy="250" r="9" spreadMethod="repeat"><stop offset="0" stop-color="#8fa3b8"/><stop offset=".55" stop-color="#b7c6d5"/><stop offset=".8" stop-color="#71879e"/><stop offset="1" stop-color="#8fa3b8"/></radialGradient>
-<linearGradient id="b" gradientUnits="userSpaceOnUse" x1="442" y1="54" x2="358" y2="446"><stop offset="0" stop-color="#8ea4ba"/><stop offset=".16" stop-color="#f1f6fa"/><stop offset=".34" stop-color="#a9bccd"/><stop offset=".7" stop-color="#4d667f"/><stop offset="1" stop-color="#213c58"/></linearGradient>
-<linearGradient id="s" gradientUnits="userSpaceOnUse" x1="400" y1="0" x2="950" y2="0"><stop offset="0" stop-color="#7288a0"/><stop offset=".3" stop-color="#e8eff5"/><stop offset=".55" stop-color="#a3b6c8"/><stop offset="1" stop-color="#d3dee8"/></linearGradient>
-<linearGradient id="f" gradientUnits="userSpaceOnUse" x1="270" y1="90" x2="540" y2="410"><stop offset="0" stop-color="#fff" stop-opacity=".42"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#0b1f36" stop-opacity=".6"/></linearGradient>
-<linearGradient id="e" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07182b"/><stop offset="1" stop-color="#2b4865"/></linearGradient></defs>
-<path fill="#081a2e" d="M130 396L330 470H960V452H420L240 400Z"/>
-<path fill="url(#s)" d="M260 420H960V450H400Z"/><path fill="#d4a24c" d="M400 450H960V454H400Z"/>
-<path fill="url(#b)" d="M442 54.4L302 24.4A200 200 0 0 0 218 415.6L358 445.6Z"/>
-<circle cx="400" cy="250" r="200" fill="url(#r)"/><circle cx="400" cy="250" r="200" fill="url(#f)"/><circle cx="400" cy="250" r="198.5" fill="none" stroke="#e9f0f6" stroke-width="2" opacity=".6"/>
-<circle cx="400" cy="250" r="66" fill="url(#e)"/><path fill="#8ba0b5" d="M400 184a66 66 0 0 1 0 132a60 66 0 0 0 0-132Z" opacity=".55"/><circle cx="400" cy="250" r="66" fill="none" stroke="#d4a24c" stroke-width="4"/></svg></div>
-</div></header>
-<main class="band"><div class="in">
-<section id="sayilar"><div class="row"><h2>Haftalık sayılar</h2><div id="years" role="group" aria-label="Yıl"></div></div><div id="months"></div></section>
-<section id="firmalar"><div class="row"><h2>Firmaya göre haberler</h2></div><div class="firms"><div><h3>Çelik üreticileri</h3><div id="fu"></div><button type="button" id="hep" aria-expanded="false" hidden></button></div><div><h3>Ekipman firmaları</h3><div id="fe"></div></div></div></section>
-<section id="ara"><div class="row"><h2>Bütün haberler</h2></div>
-<div class="bar"><div><label for="q">Ara</label><input id="q" type="search" placeholder="Firma, ülke ya da konu yazın" autocomplete="off"></div><div><label for="h">Hat türü</label><select id="h"><option value="">Bütün hatlar</option></select></div></div>
-<div class="st"><p id="n" role="status">Yükleniyor</p><button type="button" id="clr" hidden>Süzgeci temizle</button></div>
-<div id="list"></div><button type="button" id="more" hidden>Daha eskileri göster</button></section></div></main>
+<header class="ust band"><div class="in"><a class="mark" href="#bas">Soğuk<span>Radar</span></a><nav aria-label="Bölümler"><a href="#haftalar">Haftalar</a><a href="#firmalar">Firmalar</a><a href="#haberler">Haberler</a></nav></div></header>
+<main id="bas">
+<section class="ac band"><div class="in"><div class="sol"><div><h1>Soğuk haddede ne oluyorsa radarda</h1><p class="alt">Soğuk hadde, asitleme, tavlama, galvaniz ve nihai hatların haftalık bülteni. Radardaki her nokta bir haberdir: yenisi dışta, eskisi göbeğe yakındır.</p><a class="go" id="last" href="#haberler">Sayılara git</a></div>
+<div class="kart" id="kart"></div></div>
+<div class="radar" id="radar"><div class="yuz"></div><div class="sup"></div><div class="gobek"></div><svg viewBox="0 0 1000 1000" aria-hidden="true" id="yay"></svg></div></div></section>
+<section class="haf" id="haftalar"><div class="band"><div class="in row"><div><h2>Haftalık sayılar</h2><p>Plakaya dokunun, o haftanın bülteni açılsın.</p></div><div class="ok"><button type="button" id="geri" aria-label="Daha yeni sayılar">←</button><button type="button" id="ileri" aria-label="Daha eski sayılar">→</button></div></div></div><div class="serit" id="serit" tabindex="0" role="group" aria-label="Haftalık sayılar"></div></section>
+<section class="fir band" id="firmalar"><div class="in"><div class="row"><div><h2>Kim ne yapıyor</h2><p>Adı büyük yazılan firmanın haberi çoktur. Kalın yazılanlar çelik üreticisi, ince yazılanlar ekipman firmasıdır.</p></div></div><div class="bulut" id="bulut"></div></div></section>
+<section class="hab band" id="haberler"><div class="in"><div class="row"><h2>Bütün haberler</h2></div>
+<div class="bar"><div><label for="q">Ara</label><input id="q" type="search" placeholder="Firma, ülke ya da konu" autocomplete="off"></div><div><label for="h">Hat türü</label><select id="h"><option value="">Bütün hatlar</option></select></div></div>
+<div class="st"><p id="n" role="status">Yükleniyor</p><button type="button" id="clr" hidden>Süzgeci temizle</button></div><ul id="list"></ul><button type="button" id="more" hidden>Daha fazla haber</button></div></section></main>
 <footer class="band"><div class="in">SoğukRadar, Zeynel Abidin Çopur tarafından hazırlanır. Haber özetleri kısadır; ayrıntı için her haberin kaynağı bağlıdır.</div></footer>
 <script>{
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const F=s=>String(s??'').toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\u0131/g,'i');
 const AY=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
 const D=s=>/^\d{4}-\d\d-\d\d/.test(s)?+s.slice(8,10)+' '+AY[+s.slice(5,7)-1]+' '+s.slice(0,4):'';
-const U=u=>/^https?:\/\//.test(u||'')?u:'',Z=n=>String(n).padStart(2,'0'),ADET=8,CIZGI=16;
-const H={'Soguk hadde':'Soğuk hadde','Tandem soguk hadde (TCM)':'Soğuk hadde','Soguk hadde + kaplama hatti':'Soğuk hadde','Galvaniz hatti (CGL)':'Galvaniz','Elektrik celigi hatti':'Elektrik çeliği','Asitleme hatti':'Asitleme','Boyama hatti (CCL)':'Boyama','Teneke hatti (ETL)':'Teneke','Surekli tavlama (CAL)':'Tavlama','Dilme / boy kesme / SSC':'Dilme ve boy kesme','Belirsiz':''};
-const hat=h=>H[h]??h??'',ulke=u=>({'Turkiye':'Türkiye','Cin':'Çin','Italya':'İtalya','G. Kore':'Güney Kore','Birlesik Krallik':'Birleşik Krallık'}[u]??u??'');
-let all=[],news=[],yil=0,firma='',kac=0,hep=false;const GOZDE=12;
+const U=u=>/^https?:\/\//.test(u||'')?u:'',Z=n=>String(n).padStart(2,'0'),CIZGI=12,TUR=14;
+const H={'Soguk hadde':'Soğuk hadde','Tandem soguk hadde (TCM)':'Soğuk hadde','Reversing soguk hadde (RCM)':'Soğuk hadde','Soguk hadde + kaplama hatti':'Soğuk hadde','Galvaniz hatti (CGL)':'Galvaniz','Zn-Al-Mg / Galvalume kaplama':'Galvaniz','Elektro galvaniz (EGL)':'Galvaniz','Elektrik celigi hatti':'Elektrik çeliği','Asitleme hatti':'Asitleme','Boyama hatti (CCL)':'Boyama','Teneke hatti (ETL)':'Teneke','Surekli tavlama (CAL)':'Tavlama','Kutu tavlama (BAF)':'Tavlama','Dilme / boy kesme / SSC':'Dilme','Belirsiz':''};
+const hat=h=>H[h]??h??'',ulke=u=>({'Turkiye':'Türkiye','Cin':'Çin','Italya':'İtalya','G. Kore':'Güney Kore','Birlesik Krallik':'Birleşik Krallık','Isvec':'İsveç','Ispanya':'İspanya','Belcika':'Belçika'}[u]??u??'');
+const sakin=matchMedia('(prefers-reduced-motion:reduce)').matches,VT=f=>document.startViewTransition&&!sakin?document.startViewTransition(f):f();
 const slug=s=>F(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-// Haftanın ait olduğu ay: ISO haftasının perşembesi
-const ayi=(y,w)=>{const d=new Date(Date.UTC(y,0,4));d.setUTCDate(d.getUTCDate()-((d.getUTCDay()+6)%7)+(w-1)*7+3);return d.getUTCMonth()};
-const haber=(h,s)=>{const u=U(h.url);return `<li>${h.firma?`<b>${E(h.firma)}</b>`:''}${E(h.cumle||h.baslik)}<span>${[hat(h.hat),ulke(h.ulke),D(h.tarih),h.tekrar?'ilk kez '+h.tekrar+' sayısında':''].filter(Boolean).map(E).join(', ')}</span>${u?`<a href="${E(u)}" target="_blank" rel="noopener">Kaynağı aç</a>`:''}${s?`<a href="${E(s.dosya)}">Sayı ${s.yil}/${Z(s.hafta)}</a>`:''}</li>`};
-function sayilar(){
- const years=[...new Set(all.map(x=>x.yil))].sort((a,b)=>b-a);
- $('years').innerHTML=years.map(y=>`<button type="button" data-y="${+y}" aria-pressed="${y==yil}">${+y}</button>`).join('');
- const m=new Map();for(const x of all.filter(x=>x.yil==yil)){const a=ayi(x.yil,x.hafta);m.set(a,[...(m.get(a)||[]),x])}
- $('months').innerHTML=[...m].sort((a,b)=>b[0]-a[0]).map(([a,L])=>`<div><h3>${AY[a]}</h3><div>${L.sort((a,b)=>a.hafta-b.hafta).map(x=>`<a href="${E(x.dosya)}" aria-label="${x.yil} yılı ${x.hafta}. hafta, ${x.haberler.length} haber" title="${x.hafta}. hafta, ${x.haberler.length} haber">${x.hafta}</a>`).join('')}</div></div>`).join('');
+let all=[],news=[],firma='',kac=CIZGI,sira=[],su=0,zaman=0;
+const alt=n=>[hat(n.h.hat),ulke(n.h.ulke),D(n.h.tarih)].filter(Boolean).map(E).join(', ');
+const bag=n=>{const u=U(n.h.url);return `${u?`<a href="${E(u)}" target="_blank" rel="noopener">Kaynağı aç</a>`:''}<a href="${E(n.x.dosya)}" data-s>Sayı ${n.x.yil}/${Z(n.x.hafta)}</a>`};
+// Radar: her hat turu bir dilim, disa yakin olan yeni
+function radar(){
+ const g=new Map();for(const n of news){const k=hat(n.h.hat)||'Diğer';g.set(k,[...(g.get(k)||[]),n])}
+ const L=[...g].sort((a,b)=>b[1].length-a[1].length),top=L.reduce((s,[,v])=>s+Math.max(v.length,2.6),0),P=(a,r)=>[500+r*Math.sin(a),500-r*Math.cos(a)];
+ let a0=.12,svg='',btn='';const enyeni=all[0].donem;
+ for(const [k,v] of L){const g2=Math.max(v.length,2.6)/top*2*Math.PI,a1=a0+g2,o=(a0+a1)/2,ters=o>Math.PI*.5&&o<Math.PI*1.5,r=ters?489:468;
+  const [x,y]=P(ters?a1:a0,r),[x2,y2]=P(ters?a0:a1,r),[c,d]=P(a0,92),[e,f]=P(a0,435),id='y'+slug(k);
+  svg+=`<line x1="${c}" y1="${d}" x2="${e}" y2="${f}"/><path id="${id}" fill="none" d="M${x} ${y}A${r} ${r} 0 ${g2>Math.PI?1:0} ${ters?0:1} ${x2} ${y2}"/><text text-anchor="middle"><textPath href="#${id}" startOffset="50%">${E(k)}</textPath></text>`;
+  v.forEach((n,i)=>{const t=v.length>1?i/(v.length-1):0,a=a0+g2*(v.length>1?.14+.72*((i*.618+.2)%1):.5),rr=395-t*235,[bx,by]=P(a,rr);n.g=-(TUR-a/(2*Math.PI)*TUR);
+   btn+=`<button type="button" class="nok${n.x.donem==enyeni?' son':''}" data-i="${news.indexOf(n)}" aria-pressed="false" aria-label="${E((n.h.firma||k)+', '+D(n.h.tarih))}" title="${E(n.h.firma||k)}" style="left:${bx/10}%;top:${by/10}%;--g:${n.g}s"><i></i></button>`});a0=a1}
+ $('yay').innerHTML=svg;$('radar').insertAdjacentHTML('beforeend',btn);
+ sira=news.map((n,i)=>i).filter(i=>news[i].x.donem==enyeni);goster(sira[0]);oto(!sakin);
 }
-function firmalar(){
- for(const [id,t] of [['fu','u'],['fe','e']]){const m=new Map();for(const n of news)for(const [a,k] of n.h.firmalar||[])if(k==t)m.set(a,(m.get(a)||0)+1);
-  const L=[...m].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'tr'));if(t=='u'){$('hep').hidden=L.length<=GOZDE;$('hep').textContent=hep?'Daha az göster':`Bütün üreticiler (${L.length})`;$('hep').setAttribute('aria-expanded',hep)}
-  $(id).innerHTML=L.filter(([a],i)=>t=='e'||hep||i<GOZDE||a==firma).map(([a,c])=>`<button type="button" data-f="${E(a)}" aria-pressed="${a==firma}">${E(a)}<b>${c}</b></button>`).join('')}
-}
+function goster(i){const n=news[i];if(!n)return;for(const b of document.querySelectorAll('.nok'))b.setAttribute('aria-pressed',b.dataset.i==i);
+ $('kart').innerHTML=`<small>${alt(n)}</small><b>${E(n.h.firma||'')}</b><p>${E(n.h.cumle||n.h.baslik)}</p><div>${bag(n)}<button type="button" id="oto">${zaman?'Akışı durdur':'Akışı başlat'}</button></div>`}
+function oto(ac){clearInterval(zaman);zaman=ac?setInterval(()=>{if(document.hidden||$('kart').matches(':hover,:focus-within'))return;su=(su+1)%sira.length;VTk(()=>goster(sira[su]))},6000):0;const b=$('oto');if(b)b.textContent=zaman?'Akışı durdur':'Akışı başlat'}
+const VTk=f=>{const k=$('kart');if(sakin||!k.animate)return f();k.animate([{opacity:1},{opacity:0,transform:'translateX(-14px)'}],{duration:180,easing:'ease-in'}).onfinish=()=>{f();k.animate([{opacity:0,transform:'translateX(22px)'},{opacity:1,transform:'none'}],{duration:420,easing:'cubic-bezier(.2,.8,.2,1)'})}};
+$('radar').addEventListener('click',e=>{const b=e.target.closest('.nok');if(b){oto(false);VTk(()=>goster(+b.dataset.i))}});
+$('kart').addEventListener('click',e=>{if(e.target.id=='oto')oto(!zaman)});
+if(!sakin)$('bas').addEventListener('pointermove',e=>{if(e.pointerType=='mouse')$('radar').style.setProperty('--isik',(e.clientX/innerWidth*70-35)+(e.clientY/innerHeight*30)+'deg')});
+function haftalar(){
+ $('serit').innerHTML=all.map(x=>{const f=[...new Set(x.haberler.map(h=>h.firma).filter(Boolean))],y=f.length>4?[...f.slice(0,3),`ve ${f.length-3} firma daha`]:f;return `<a class="pl" href="${E(x.dosya)}" data-s aria-label="${x.yil} yılı ${x.hafta}. hafta, ${x.haberler.length} haber"><span class="no">${Z(x.hafta)}</span><small>${x.yil}, ${D(x.gonderildi).replace(/ \d{4}$/,'')}<br>${x.haberler.length} haber</small><ul>${y.map(a=>`<li>${E(a)}</li>`).join('')}</ul></a>`}).join('');uc()}
+const s=$('serit'),uc=()=>{$('geri').disabled=s.scrollLeft<8;$('ileri').disabled=s.scrollLeft+s.clientWidth>s.scrollWidth-8},it=y=>s.scrollBy({left:y*304*Math.max(1,Math.floor(s.clientWidth/380)),behavior:sakin?'auto':'smooth'});
+$('geri').onclick=()=>it(-1);$('ileri').onclick=()=>it(1);s.addEventListener('scroll',uc,{passive:true});s.addEventListener('keydown',e=>{if(e.key=='ArrowRight'||e.key=='ArrowLeft'){e.preventDefault();it(e.key=='ArrowRight'?1:-1)}});addEventListener('resize',uc);
+function firmalar(){const m=new Map();for(const n of news)for(const [a,k] of n.h.firmalar||[]){const v=m.get(a)||{c:0,k};v.c++;m.set(a,v)}
+ $('bulut').className='bulut'+(firma?' var':'');$('bulut').innerHTML=[...m].sort((a,b)=>b[1].c-a[1].c||a[0].localeCompare(b[0],'tr')).map(([a,v])=>`<button type="button" class="${v.k=='e'?'e':'u'}" style="--k:${Math.min(v.c-1,4)*.55}" data-f="${E(a)}" aria-pressed="${a==firma}">${E(a)}<sup>${v.c}</sup></button>`).join('')}
 function draw(){
- const ks=F($('q').value.trim()).split(/\s+/).filter(Boolean),hh=$('h').value,suz=firma||hh||ks.length;
- $('clr').hidden=!suz;
- if(suz){
-  const L=news.filter(n=>(!firma||(n.h.firmalar||[]).some(f=>f[0]==firma))&&(!hh||hat(n.h.hat)==hh)&&ks.every(k=>n.t.includes(k)));
-  const ad=[firma,hh,ks.length?`“${$('q').value.trim()}”`:''].filter(Boolean).join(', ');
-  $('n').textContent=L.length?`${ad}: ${L.length} haber`:`${ad}: haber bulunamadı`;
-  const k=kac||CIZGI;$('list').innerHTML=L.length?`<ul>${L.slice(0,k).map(n=>haber(n.h,n.x)).join('')}</ul>`:'';$('more').hidden=L.length<=k;return}
- const k=kac||ADET;$('n').textContent=`${all.length} sayı, ${news.length} haber`;$('more').hidden=all.length<=k;
- $('list').innerHTML=all.slice(0,k).map(x=>`<article><div class="art"><div><h3>${x.yil}/${Z(x.hafta)}</h3><p class="d">${D(x.gonderildi)}</p></div><a class="open" href="${E(x.dosya)}">Sayıyı aç</a></div><div><ul>${x.haberler.map(h=>haber(h)).join('')}</ul>${x.duzeltme?`<p class="w"><b>Düzeltme.</b> ${E(x.duzeltme)}</p>`:''}</div></article>`).join('');
-}
-const sec=(f,git)=>{firma=f;kac=0;firmalar();draw();if(git)$('ara').scrollIntoView()};
+ const ks=F($('q').value.trim()).split(/\s+/).filter(Boolean),hh=$('h').value,suz=firma||hh||ks.length;$('clr').hidden=!suz;
+ const L=suz?news.filter(n=>(!firma||(n.h.firmalar||[]).some(f=>f[0]==firma))&&(!hh||hat(n.h.hat)==hh)&&ks.every(k=>n.t.includes(k))):news;
+ const ad=[firma,hh,ks.length?`“${$('q').value.trim()}”`:''].filter(Boolean).join(', ');
+ $('n').textContent=suz?(L.length?`${ad}: ${L.length} haber`:`${ad}: haber bulunamadı. Başka bir sözcük deneyin.`):`${all.length} sayıda ${news.length} haber`;
+ $('list').innerHTML=L.slice(0,kac).map(n=>`<li style="view-transition-name:h${news.indexOf(n)}"><time datetime="${E(n.h.tarih)}">${D(n.h.tarih)}</time><b>${E(n.h.firma||hat(n.h.hat))}</b><p>${E(n.h.cumle||n.h.baslik)}<small>${[hat(n.h.hat),ulke(n.h.ulke)].filter(Boolean).map(E).join(', ')}</small></p><div>${bag(n)}</div></li>`).join('');$('more').hidden=L.length<=kac}
+const sec=(f,git)=>{firma=f;kac=CIZGI;VT(()=>{firmalar();draw()});if(git)setTimeout(()=>$('haberler').scrollIntoView(),sakin?0:260)};
 const adres=()=>{const m=/^#firma-(.+)$/.exec(location.hash);if(!m)return;const f=news.flatMap(n=>(n.h.firmalar||[]).map(x=>x[0])).find(a=>slug(a)==m[1]);if(f)sec(f,true)};
-$('years').addEventListener('click',e=>{const b=e.target.closest('button');if(b){yil=+b.dataset.y;sayilar()}});
-$('firmalar').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id=='hep'){hep=!hep;firmalar();return}const f=b.dataset.f==firma?'':b.dataset.f;$('q').value='';$('h').value='';history.replaceState(null,'',f?'#firma-'+slug(f):location.pathname);sec(f,!!f)});
-$('q').addEventListener('input',()=>{kac=0;draw()});$('h').addEventListener('change',()=>{kac=0;draw()});
-$('clr').addEventListener('click',()=>{$('q').value='';$('h').value='';history.replaceState(null,'',location.pathname);sec('')});
-$('more').addEventListener('click',()=>{const suz=!$('clr').hidden;kac=(kac||(suz?CIZGI:ADET))+(suz?CIZGI:ADET);draw()});
+const temiz=()=>{$('q').value='';$('h').value='';history.replaceState(null,'',location.pathname)};
+$('bulut').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=b.dataset.f==firma?'':b.dataset.f;temiz();if(f)history.replaceState(null,'','#firma-'+slug(f));sec(f,!!f)});
+$('q').addEventListener('input',()=>{kac=CIZGI;draw()});$('h').addEventListener('change',()=>{kac=CIZGI;VT(draw)});$('clr').addEventListener('click',()=>{temiz();sec('')});$('more').addEventListener('click',()=>{kac+=CIZGI;VT(draw)});
+addEventListener('keydown',e=>{if(e.key=='/'&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();$('q').focus()}});
 addEventListener('hashchange',adres);
+// Sayfalar arasi gecis: plakadaki numara, sayinin basligindaki numaraya donusur
+const adla=(a,g)=>{const n=a&&a.querySelector('.no');if(!n)return;n.style.viewTransitionName='sayi';g?.finished.finally(()=>n.style.viewTransitionName='')};
+addEventListener('pageswap',e=>{const u=e.activation?.entry?.url;if(!e.viewTransition||!u)return;adla([...document.querySelectorAll('.pl')].find(a=>a.href==u.split('#')[0]),e.viewTransition)});
+addEventListener('pagereveal',e=>{const u=window.navigation?.activation?.from?.url;if(e.viewTransition&&u){const a=[...document.querySelectorAll('.pl')].find(a=>a.href==u.split('#')[0]);if(a){const r=a.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)adla(a,e.viewTransition)}}});
 fetch('dizin.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
- all=d.sort((a,b)=>a.donem<b.donem?1:-1);yil=all[0].yil;const s=all[0];
+ all=d.sort((a,b)=>a.donem<b.donem?1:-1);const s0=all[0];
  news=all.flatMap(x=>x.haberler.filter(h=>!h.tekrar).map(h=>({x,h,t:F([h.firma,h.cumle,h.baslik,hat(h.hat),ulke(h.ulke),(h.firmalar||[]).map(f=>f[0]).join(' '),x.donem,x.yil+'/'+Z(x.hafta)].join(' '))}))).sort((a,b)=>a.h.tarih<b.h.tarih?1:-1);
- $('last').href=s.dosya;$('last').textContent='Son sayıyı oku: '+s.yil+'/'+Z(s.hafta);
- const f=[...new Set(s.haberler.map(h=>h.firma).filter(Boolean))].slice(0,4);if(f.length)$('hp').textContent='Son sayıda '+f.join(', ')+(s.haberler.length>f.length?' ve daha fazlası':'')+' var. Eski sayılara hafta, firma ya da hat türünden ulaşabilirsiniz.';
+ $('last').href=s0.dosya;$('last').dataset.s='';$('last').textContent='Son sayıyı oku: '+s0.yil+'/'+Z(s0.hafta);
  $('h').insertAdjacentHTML('beforeend',[...new Set(news.map(n=>hat(n.h.hat)).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'tr')).map(h=>`<option>${E(h)}</option>`).join(''));
- sayilar();firmalar();draw();adres()}).catch(()=>{$('n').textContent='Arşiv açılamadı. Sayfayı yenileyin.'});
+ haftalar();firmalar();draw();radar();adres()}).catch(()=>{$('n').textContent='Arşiv açılamadı. Sayfayı yenileyin.'});
 }</script>
 </body></html>
