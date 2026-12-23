@@ -25,26 +25,34 @@ nav{display:flex;gap:4px 22px}nav a{min-height:44px;display:inline-flex;align-it
 .ust::after{content:"";position:absolute;inset:auto 0 0;height:3px;background:var(--altin);transform:scaleX(0);transform-origin:0 0}
 /* acilis: bobin alni = radar */
 .ac{background:radial-gradient(120% 90% at 78% 40%,#1b4167,#0b1d31 62%);color:#fff;overflow:clip;position:relative}
-.ac .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:32px;align-items:center;min-height:min(780px,calc(100svh - 62px));padding-block:28px 40px}
+.ac .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:32px;align-items:end;min-height:min(820px,calc(100svh - 62px));padding-block:28px 34px;position:relative;z-index:1}
+#gl{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.sol{align-self:center;padding-bottom:78px}
 .ac p.alt{color:#c3d2e1;font-size:17px;max-width:34em;margin:18px 0 26px}
 .go{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;background:var(--altin);color:#0b1d31;font-weight:700;text-decoration:none;border-radius:99px;transition:gap .35s var(--akis),background .2s}.go:hover{gap:18px;background:#f0c675}
 .kart{margin-top:34px;padding-top:20px;border-top:1px solid #35557a;min-height:206px;max-width:560px}
 .kart b{display:block;font-size:25px;line-height:1.15;font-stretch:112%;margin-bottom:6px}.kart small{display:block;font-size:14px;color:#a9bdd2;margin-bottom:6px}.kart div{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:6px}.kart a,.kart button{min-height:44px;display:inline-flex;align-items:center;font-weight:600;background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:5px;color:#fff}
 #oto{color:#a9bdd2}
-.radar{position:relative;width:min(100%,86svh);aspect-ratio:1;justify-self:end;container-type:inline-size}
+.radar{position:relative;width:min(94%,72svh);aspect-ratio:1;justify-self:end;margin-right:6%;container-type:inline-size;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}.radar.tut{cursor:grabbing}.var3d .yuz,.var3d .gobek{display:none}
 .yuz,.yuz::before,.yuz::after,.sup,.gobek{position:absolute;border-radius:50%}
-.yuz{inset:6.5%;background:repeating-radial-gradient(circle,#0000 0 .52cqw,#0a1c2f55 .56cqw .66cqw,#ffffff2e .72cqw .8cqw),conic-gradient(from var(--isik),#8ea6bd,#eef5fb 9%,#7f97af 21%,#3f5c79 34%,#a9bfd3 47%,#f4f9fd 57%,#7189a2 70%,#33506d 83%,#8ea6bd);box-shadow:0 3cqw 9cqw #020a14b0,inset 0 0 0 .35cqw #f3f8fc80;transition:--isik .9s var(--akis)}
+.yuz{inset:0;background:repeating-radial-gradient(circle,#0000 0 .52cqw,#0a1c2f55 .56cqw .66cqw,#ffffff2e .72cqw .8cqw),conic-gradient(from var(--isik),#8ea6bd,#eef5fb 9%,#7f97af 21%,#3f5c79 34%,#a9bfd3 47%,#f4f9fd 57%,#7189a2 70%,#33506d 83%,#8ea6bd);box-shadow:0 3cqw 9cqw #020a14b0,inset 0 0 0 .35cqw #f3f8fc80;transition:--isik .9s var(--akis)}
 .yuz::before{content:"";inset:0;background:radial-gradient(circle at 34% 24%,#ffffff52,#0000 44%),radial-gradient(circle,#06132200 52%,#061322a8)}
 .yuz::after{content:"";inset:0;background:radial-gradient(circle,#0b1d3166,#0b1d3199)}
-.sup{inset:6.5%;background:conic-gradient(from 0deg,#e0ae5500 0 68%,#e0ae5530 84%,#ffe2a6cc 99.6%,#fff3d6 100%);animation:don 14s linear infinite;will-change:transform}
-.gobek{inset:41.5%;background:radial-gradient(circle at 60% 70%,#1a3a5a,#050f1b 70%);box-shadow:0 0 0 .7cqw var(--altin),inset 0 1.4cqw 3cqw #000b}
+.sup{inset:7%;background:conic-gradient(from 0deg,#e0ae5500 0 70%,#e0ae5522 86%,#ffe2a699 99.6%,#fff3d6 100%);animation:don 14s linear infinite;will-change:transform}
+.gobek{inset:41%;background:radial-gradient(circle at 60% 70%,#1a3a5a,#050f1b 70%);box-shadow:0 0 0 .7cqw var(--altin),inset 0 1.4cqw 3cqw #000b}
 @keyframes don{to{transform:rotate(1turn)}}
-.radar svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;font-size:22px;font-weight:600;font-stretch:108%}.radar svg text{fill:#dbe7f2}.radar svg line{stroke:#ffffff38;stroke-width:1.5}
-.nok{position:absolute;width:44px;height:44px;margin:-22px;border:0;background:none;padding:0;display:grid;place-items:center;z-index:1}
+.radar svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;font-size:25px;font-weight:650;font-stretch:104%}.radar svg text{fill:#fff}.radar svg .cem{fill:none;stroke:#0b1d31d9;stroke-width:62}.radar svg line{stroke:#ffffff38;stroke-width:1.5}
+.nok{cursor:pointer;position:absolute;width:44px;height:44px;margin:-22px;border:0;background:none;padding:0;display:grid;place-items:center;z-index:1}
 .nok i{width:13px;height:13px;border-radius:50%;background:#e9f3fc;box-shadow:0 0 0 3px #0b1d31b3;transition:scale .3s var(--akis)}.nok.son i{width:19px;height:19px;background:var(--altin)}
 .nok::after{content:"";position:absolute;width:19px;height:19px;border-radius:50%;border:2px solid #ffe2a6;opacity:0;animation:yan 14s linear infinite;animation-delay:var(--g)}
 @keyframes yan{0%{opacity:.95;transform:scale(.8)}9%,100%{opacity:0;transform:scale(3.1)}}
 .nok:hover,.nok[aria-pressed=true]{z-index:3}.nok:hover i,.nok[aria-pressed=true] i{scale:1.55;box-shadow:0 0 0 3px #0b1d31,0 0 0 6px #fff}
+/* tandem hadde: sac her ayakta incelir, inceldikce hizlanir */
+.had{--y:clamp(150px,17vw,230px);height:var(--y);position:relative;overflow:clip;background:linear-gradient(#0b1d31,#122f4d 48%,#0b1d31)}
+.sac{position:absolute;inset:0;z-index:1;display:flex;align-items:center}.sac i{flex:1;height:calc(var(--y)*var(--h));background:linear-gradient(#ffffffb0,#fff0 22% 70%,#0b1d3199),repeating-linear-gradient(100deg,#7f97af 0 34px,#dfe9f2 60px 86px,#8ea6bd 120px 150px,#c4d3e0 176px,#7f97af 210px);background-size:100% 100%,213.2px 100%;animation:ak var(--t) linear infinite}.sac i:first-child,.sac i:last-child{flex:.5}
+@keyframes ak{to{background-position:0 0,213.2px 0}}
+.aya{position:absolute;top:0;bottom:0;width:0}.aya::before{content:"";position:absolute;inset:0 calc(var(--y)*-.2);background:linear-gradient(90deg,#1d3d5d,#2c5278 18% 24%,#17344f 30% 70%,#2c5278 78% 84%,#132c45);opacity:.72}
+.mer{position:absolute;z-index:2;width:calc(var(--y)*var(--c));aspect-ratio:1;left:calc(var(--y)*var(--c)/-2);top:calc(50% + var(--y)*var(--m) - var(--y)*var(--c)/2);border-radius:50%;background:radial-gradient(circle,#0b1d31 0 9%,#e0ae55 10% 14%,#0000 15%),conic-gradient(#e8f0f7,#5d7894 12%,#b9cadb 25%,#48637f 38%,#e8f0f7 50%,#5d7894 62%,#b9cadb 75%,#48637f 88%,#e8f0f7);box-shadow:0 0 0 2px #0b1d31,0 4px 14px #0009;animation:don var(--t) linear infinite}.mer.t{animation-direction:reverse}
+@media(max-width:760px){.aya:nth-of-type(odd){display:none}}
 /* haftalar: celik serit */
 .haf{background:light-dark(#dfe7ef,#0e2238);padding-block:clamp(40px,6vw,76px)}
 .row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 24px;margin-bottom:24px}.row p{color:var(--soft);max-width:46em;margin-top:8px}
@@ -77,19 +85,23 @@ footer{background:var(--gece);color:#c3d2e1;padding-block:34px}
 @keyframes cik{to{opacity:0;transform:scale(.985)}}@keyframes gir{from{opacity:0;transform:translateY(22px)}}
 @supports(animation-timeline:view()){
 .ust::after{animation:dolu linear both;animation-timeline:scroll()}@keyframes dolu{to{transform:none}}
-.radar{animation:sar linear both;animation-timeline:scroll();animation-range:0 90svh}@keyframes sar{to{transform:translateY(12%) scale(.84);opacity:.5}}
+.ust::before{content:"";position:absolute;z-index:1;left:0;bottom:-10px;width:24px;height:24px;border-radius:50%;background:radial-gradient(circle,#0b1d31 0 20%,#e0ae55 21% 30%,#0000 31%),repeating-radial-gradient(circle,#5f7a95 0 1px,#e6eef6 1.4px 2.4px),#b9c9d8;box-shadow:inset 0 0 0 1px #fff8,0 3px 8px #0008;animation:yuvarla linear both;animation-timeline:scroll()}
+.ust::before{background:radial-gradient(circle,#0b1d31 0 20%,#e0ae55 21% 30%,#0000 31%),conic-gradient(#fff,#6f88a1 12%,#e8f0f7 30%,#4d6884 50%,#f4f9fd 66%,#7189a2 84%,#fff)}
+@keyframes yuvarla{from{transform:translateX(0) rotate(0) scale(0)}4%{transform:translateX(3vw) rotate(.5turn) scale(1)}to{transform:translateX(calc(100vw - 26px)) rotate(14turn)}}
+#list li{animation:sur linear both;animation-timeline:view();animation-range:entry 0 entry 90%}@keyframes sur{from{transform:translateX(-36px);opacity:.25}}
 .pl{animation:kay linear both;animation-timeline:view(inline);animation-range:entry 0 entry 100%}@keyframes kay{from{transform:perspective(900px) rotateY(-26deg) scale(.9);transform-origin:0 50%}}
 }
-@media(max-width:900px){.ac .in{grid-template-columns:minmax(0,1fr);gap:8px;padding-block:26px 30px;min-height:0}.radar{justify-self:center;margin:0;width:min(100%,620px);order:1}.kart{order:2;margin-top:8px}.sol{display:contents}.sol>div{order:0}.kart{min-height:190px;border:0;padding-top:0}
+@media(max-width:900px){.ac .in{grid-template-columns:minmax(0,1fr);gap:8px;padding-block:26px 34px;min-height:0}.radar{justify-self:start;margin:46px 0 0;width:min(86%,560px);order:2}.kart{order:3;margin-top:30px}.sol{display:contents}.sol>.kart{order:3}.kart{min-height:236px;border:0;padding-top:0}
 #list li{grid-template-columns:minmax(0,1fr) auto;gap:4px 16px}#list time{grid-column:1/-1}#list p{grid-column:1/-1;order:3}#list div{flex-direction:row;gap:18px;order:4;grid-column:1/-1}#list b{grid-column:1/-1}}
-@media(max-width:560px){.bar{grid-template-columns:minmax(0,1fr)}nav{gap:0 15px;font-size:15px}.mark{font-size:19px}.nok i{width:10px;height:10px}.nok.son i{width:15px;height:15px}.radar svg{font-size:27px}.ok{display:none}}
+@media(max-width:560px){.bar{grid-template-columns:minmax(0,1fr)}nav{gap:0 15px;font-size:15px}.mark{font-size:19px}.nok i{width:10px;height:10px}.nok.son i{width:15px;height:15px}.radar svg{font-size:37px}.radar svg .cem{stroke-width:74}.ok{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after,::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important;transition:none!important}}
 </style></head><body>
 <header class="ust band"><div class="in"><a class="mark" href="#bas">Soğuk<span>Radar</span></a><nav aria-label="Bölümler"><a href="#haftalar">Haftalar</a><a href="#firmalar">Firmalar</a><a href="#haberler">Haberler</a></nav></div></header>
 <main id="bas">
-<section class="ac band"><div class="in"><div class="sol"><div><h1>Soğuk haddede ne oluyorsa radarda</h1><p class="alt">Soğuk hadde, asitleme, tavlama, galvaniz ve nihai hatların haftalık bülteni. Radardaki her nokta bir haberdir: yenisi dışta, eskisi göbeğe yakındır.</p><a class="go" id="last" href="#haberler">Sayılara git</a></div>
+<section class="ac band" id="ac"><canvas id="gl" aria-hidden="true"></canvas><div class="in"><div class="sol"><div><h1>Soğuk haddede ne oluyorsa radarda</h1><p class="alt">Soğuk hadde, asitleme, tavlama, galvaniz ve nihai hatların haftalık bülteni. Bobinin üzerindeki her nokta bir haberdir: yenisi dışta, eskisi göbeğe yakındır.</p><a class="go" id="last" href="#haberler">Sayılara git</a></div>
 <div class="kart" id="kart"></div></div>
 <div class="radar" id="radar"><div class="yuz"></div><div class="sup"></div><div class="gobek"></div><svg viewBox="0 0 1000 1000" aria-hidden="true" id="yay"></svg></div></div></section>
+<div class="had" id="had" aria-hidden="true"></div>
 <section class="haf" id="haftalar"><div class="band"><div class="in row"><div><h2>Haftalık sayılar</h2><p>Plakaya dokunun, o haftanın bülteni açılsın.</p></div><div class="ok"><button type="button" id="geri" aria-label="Daha yeni sayılar">←</button><button type="button" id="ileri" aria-label="Daha eski sayılar">→</button></div></div></div><div class="serit" id="serit" tabindex="0" role="group" aria-label="Haftalık sayılar"></div></section>
 <section class="fir band" id="firmalar"><div class="in"><div class="row"><div><h2>Kim ne yapıyor</h2><p>Adı büyük yazılan firmanın haberi çoktur. Kalın yazılanlar çelik üreticisi, ince yazılanlar ekipman firmasıdır.</p></div></div><div class="bulut" id="bulut"></div></div></section>
 <section class="hab band" id="haberler"><div class="in"><div class="row"><h2>Bütün haberler</h2></div>
@@ -113,11 +125,11 @@ const bag=n=>{const u=U(n.h.url);return `${u?`<a href="${E(u)}" target="_blank" 
 function radar(){
  const g=new Map();for(const n of news){const k=hat(n.h.hat)||'Diğer';g.set(k,[...(g.get(k)||[]),n])}
  const L=[...g].sort((a,b)=>b[1].length-a[1].length),top=L.reduce((s,[,v])=>s+Math.max(v.length,2.6),0),P=(a,r)=>[500+r*Math.sin(a),500-r*Math.cos(a)];
- let a0=.12,svg='',btn='';const enyeni=all[0].donem;
- for(const [k,v] of L){const g2=Math.max(v.length,2.6)/top*2*Math.PI,a1=a0+g2,o=(a0+a1)/2,ters=o>Math.PI*.5&&o<Math.PI*1.5,r=ters?489:468;
-  const [x,y]=P(ters?a1:a0,r),[x2,y2]=P(ters?a0:a1,r),[c,d]=P(a0,92),[e,f]=P(a0,435),id='y'+slug(k);
+ let a0=.12,svg='<circle class="cem" cx="500" cy="500" r="467"/>',btn='';const enyeni=all[0].donem;
+ for(const [k,v] of L){const g2=Math.max(v.length,2.6)/top*2*Math.PI,a1=a0+g2,o=(a0+a1)/2,ters=o>Math.PI*.5&&o<Math.PI*1.5,r=ters?476:458;
+  const [x,y]=P(ters?a1:a0,r),[x2,y2]=P(ters?a0:a1,r),[c,d]=P(a0,96),[e,f]=P(a0,436),id='y'+slug(k);
   svg+=`<line x1="${c}" y1="${d}" x2="${e}" y2="${f}"/><path id="${id}" fill="none" d="M${x} ${y}A${r} ${r} 0 ${g2>Math.PI?1:0} ${ters?0:1} ${x2} ${y2}"/><text text-anchor="middle"><textPath href="#${id}" startOffset="50%">${E(k)}</textPath></text>`;
-  v.forEach((n,i)=>{const t=v.length>1?i/(v.length-1):0,a=a0+g2*(v.length>1?.14+.72*((i*.618+.2)%1):.5),rr=395-t*235,[bx,by]=P(a,rr);n.g=-(TUR-a/(2*Math.PI)*TUR);
+  v.forEach((n,i)=>{const t=v.length>1?i/(v.length-1):0,a=a0+g2*(v.length>1?.14+.72*((i*.618+.2)%1):.5),rr=388-t*222,[bx,by]=P(a,rr);n.g=-(TUR-a/(2*Math.PI)*TUR);
    btn+=`<button type="button" class="nok${n.x.donem==enyeni?' son':''}" data-i="${news.indexOf(n)}" aria-pressed="false" aria-label="${E((n.h.firma||k)+', '+D(n.h.tarih))}" title="${E(n.h.firma||k)}" style="left:${bx/10}%;top:${by/10}%;--g:${n.g}s"><i></i></button>`});a0=a1}
  $('yay').innerHTML=svg;$('radar').insertAdjacentHTML('beforeend',btn);
  sira=news.map((n,i)=>i).filter(i=>news[i].x.donem==enyeni);goster(sira[0]);oto(!sakin);
@@ -126,8 +138,84 @@ function goster(i){const n=news[i];if(!n)return;for(const b of document.querySel
  $('kart').innerHTML=`<small>${alt(n)}</small><b>${E(n.h.firma||'')}</b><p>${E(n.h.cumle||n.h.baslik)}</p><div>${bag(n)}<button type="button" id="oto">${zaman?'Akışı durdur':'Akışı başlat'}</button></div>`}
 function oto(ac){clearInterval(zaman);zaman=ac?setInterval(()=>{if(document.hidden||$('kart').matches(':hover,:focus-within'))return;su=(su+1)%sira.length;VTk(()=>goster(sira[su]))},6000):0;const b=$('oto');if(b)b.textContent=zaman?'Akışı durdur':'Akışı başlat'}
 const VTk=f=>{const k=$('kart');if(sakin||!k.animate)return f();k.animate([{opacity:1},{opacity:0,transform:'translateX(-14px)'}],{duration:180,easing:'ease-in'}).onfinish=()=>{f();k.animate([{opacity:0,transform:'translateX(22px)'},{opacity:1,transform:'none'}],{duration:420,easing:'cubic-bezier(.2,.8,.2,1)'})}};
-$('radar').addEventListener('click',e=>{const b=e.target.closest('.nok');if(b){oto(false);VTk(()=>goster(+b.dataset.i))}});
+$('radar').addEventListener('click',e=>{const b=e.target.closest('.nok');if(b&&!surukledi){oto(false);VTk(()=>goster(+b.dataset.i))}});
 $('kart').addEventListener('click',e=>{if(e.target.id=='oto')oto(!zaman)});
+// ---- Donen bobin (WebGL). Olmazsa CSS'teki duragan bobin kalir.
+let surukledi=false;
+const bobin=()=>{
+ const c=$('gl'),g=c.getContext('webgl',{alpha:true,premultipliedAlpha:true,antialias:false,powerPreference:'low-power'});if(!g)return;
+ const vs='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}',fs=`precision highp float;
+uniform vec2 C,V;uniform float R,A,S,L,K,Q;
+const float T=6.2831853;
+float h(float n){return fract(sin(n*127.1)*43758.5453);}
+float n1(float x){float i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(h(i),h(i+1.),f);}
+float cn(float a,float k){float x=fract(a/T)*k,i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(h(i),h(mod(i+1.,k)),f);}
+vec3 celik(float m){return mix(mix(vec3(.035,.095,.165),vec3(.29,.42,.55),smoothstep(0.,.55,m)),vec3(.93,.97,1.),smoothstep(.5,1.,m));}
+vec4 ust(vec4 a,vec3 c,float k){return vec4(mix(a.rgb,c,k),a.a+(1.-a.a)*k);}
+void main(){
+ vec2 p=gl_FragCoord.xy/Q,d=p-C;vec4 o=vec4(0.);float y0=C.y-R,t,x;
+ float g0=smoothstep(26.,0.,y0-p.y)*step(p.y,y0)*smoothstep(L,L+80.,p.x)*smoothstep(C.x+R*1.25,C.x+R*.5,p.x);o=vec4(vec3(.01,.03,.06),g0*.6);
+ // acilan sac
+ t=(p.y-y0)/V.y;x=p.x-V.x*t;
+ if(t>-.09&&t<1.02&&x<C.x&&x>L){
+  float u=x+S,m=.46+.3*sin(x/R*1.7+t*1.3+K)+.2*sin(x/R*4.1-t*2.+K*2.);
+  m+=(h(floor(t*70.))-.5)*.1+(n1(u/R*9.)-.5)*.1+(n1(u/R*42.)-.5)*.05;
+  m*=1.-.55*exp((x-C.x)/(R*.26));m+=.4*smoothstep(.05,.0,abs(t-.985))+.25*smoothstep(.04,0.,abs(t-.02));
+  vec3 q=celik(clamp(m,0.,1.));if(t<0.)q=vec3(.88,.68,.33)*(.75+.35*sin(x/R*2.+K));
+  o=ust(o,q,smoothstep(L,L+3.,x)*smoothstep(1.02,1.,t)*smoothstep(-.09,-.07,t));}
+ // govde: yuzun V boyunca kaydirilmis hali
+ float a=dot(V,V),b=dot(d,V),e=dot(d,d)-R*R,D=b*b-a*e;
+ if(D>0.&&e>-R*3.){t=(b-sqrt(D))/a;float t2=(b+sqrt(D))/a;if(t2>0.&&t<1.){t=max(t,0.);vec2 n=(d-t*V)/R;float th=atan(n.y,n.x),z=th+A;
+  float m=.2+.62*pow(max(0.,.5+.5*cos(th-1.95-K*.4)),3.)+.42*pow(max(0.,.5+.5*cos(th-.35-K*.4)),18.);
+  m+=(h(floor(t*64.))-.5)*.12+(cn(z,46.)-.5)*.13+(cn(z,190.)-.5)*.07;
+  float dk=abs(mod(z+3.14159,T)-3.14159)*R;m*=.35+.65*smoothstep(1.,4.,dk);
+  m*=1.-.5*smoothstep(.75,1.,t);m+=.3*smoothstep(.05,0.,t);
+  o=ust(o,celik(clamp(m,0.,1.)),smoothstep(0.,R*2.5,D/a>0.?sqrt(D)*2.:0.));}}
+ // alin yuzu: sarmal sarimlar
+ float r=length(d),f=clamp(R-r+.5,0.,1.);
+ if(f>0.){float th=atan(d.y,d.x),z=th+A,w=max(3.4,R/62.),s=r/w-z/T,k=floor(s),j=fract(s);
+  float c1=pow(.5+.5*cos(2.*(th-.9-K)),5.),c2=pow(.5+.5*cos(3.*(th+.5-K)),9.);
+  float m=.16+.62*c1+.26*c2;m*=.72+.56*h(k);m+=(cn(z,28.)-.5)*.13+(cn(z+h(k)*T,64.)-.5)*.12;
+  m*=.5+.5*smoothstep(0.,.3,j)*smoothstep(1.,.72,j);
+  vec3 q=celik(clamp(m,0.,1.))*mix(.66,.92,smoothstep(.0,1.,r/R));q=mix(q,vec3(.05,.14,.24),.2);
+  q+=vec3(.75,.85,.95)*smoothstep(3.,.5,abs(r-R+2.));
+  float B=R*.18;
+  if(r<B+1.){float v=r/B,al=.5+.5*cos(2.*(th-.9-K));vec3 y;
+   if(v>.86)y=mix(vec3(.45,.3,.1),vec3(1.,.86,.55),al)*(.8+.3*smoothstep(1.,.92,v));
+   else{float sg=abs(fract(z*4./T)-.5);y=mix(vec3(.03,.07,.12),celik(.2+.5*al*(.6+.4*v)),smoothstep(.03,.055,sg)*smoothstep(.36,.4,v)*smoothstep(.86,.82,v));
+    y=mix(y,vec3(.86,.66,.32)*(.55+.6*al),smoothstep(.36,.34,v)*smoothstep(.24,.26,v));}
+   q=mix(q,y,clamp(B-r+.5,0.,1.));}
+  o=ust(o,q,f);}
+ gl_FragColor=vec4(o.rgb*o.a,o.a);}`;
+ const sh=(t,x)=>{const s=g.createShader(t);g.shaderSource(s,x);g.compileShader(s);if(!g.getShaderParameter(s,g.COMPILE_STATUS))throw g.getShaderInfoLog(s);return s};
+ const P=g.createProgram();try{g.attachShader(P,sh(g.VERTEX_SHADER,vs));g.attachShader(P,sh(g.FRAGMENT_SHADER,fs))}catch(e){console.warn('bobin',e);return}
+ g.linkProgram(P);if(!g.getProgramParameter(P,g.LINK_STATUS))return;g.useProgram(P);
+ g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);g.enableVertexAttribArray(0);g.bindAttribLocation(P,0,'p');const ap=g.getAttribLocation(P,'p');g.enableVertexAttribArray(ap);g.vertexAttribPointer(ap,2,g.FLOAT,false,0,0);
+ const u={};for(const k of ['C','V','R','A','S','L','K','Q'])u[k]=g.getUniformLocation(P,k);
+ const ra=$('radar'),SAKIN=.34;let q=1,X=0,Y=0,R=1,W=0,a=0,s=0,w=sakin?0:11,l=0,isik=0,hedef=0,son=0,gor=true,cal=0,tut=null,sy=scrollY,yavas=0;
+ const olc=()=>{const k=$('ac').getBoundingClientRect(),b=ra.getBoundingClientRect();q=Math.min(devicePixelRatio||1,innerWidth<700?1.75:1.5)*(yavas>40?.6:1);W=k.width;c.width=Math.round(k.width*q);c.height=Math.round(k.height*q);R=b.width/2;X=b.left-k.left+R;Y=k.bottom-b.top-R;g.viewport(0,0,c.width,c.height)};
+ const ciz=()=>{g.uniform2f(u.C,X,Y);g.uniform2f(u.V,R*.3,R*.17);g.uniform1f(u.R,R);g.uniform1f(u.A,a%6.2831853);g.uniform1f(u.S,s%(R*4000));g.uniform1f(u.L,X-(X+R)*l);g.uniform1f(u.K,isik);g.uniform1f(u.Q,q);g.clearColor(0,0,0,0);g.clear(g.COLOR_BUFFER_BIT);g.drawArrays(g.TRIANGLES,0,3)};
+ const adim=z=>{cal=0;if(!gor||document.hidden)return;const ham=z-(son||z),dt=Math.min(.05,ham/1000);son=z;
+  if(ham>30)yavas++;else if(yavas>0&&yavas<41)yavas-=.5;if(yavas==41){yavas=1e3;olc()}
+  if(!tut)w+=(SAKIN-w)*Math.min(1,dt*1.5);a+=w*dt;s+=w*R*dt;l+=(1-l)*Math.min(1,dt*2.6);isik+=(hedef-isik)*Math.min(1,dt*4);ciz();iste()};
+ const iste=()=>{if(!cal&&!sakin)cal=requestAnimationFrame(adim)};
+ $('ac').classList.add('var3d');olc();if(sakin)l=1;ciz();iste();
+ new ResizeObserver(()=>{olc();ciz()}).observe($('ac'));document.fonts?.ready.then(()=>{olc();ciz()});
+ new IntersectionObserver(([e])=>{gor=e.isIntersecting;son=0;if(gor)iste()}).observe($('ac'));document.addEventListener('visibilitychange',()=>{son=0;iste()});
+ addEventListener('scroll',()=>{const y=scrollY;if(!tut&&!sakin)w=Math.max(-9,Math.min(12,w+(y-sy)*.02));sy=y},{passive:true});
+ $('ac').addEventListener('pointermove',e=>{if(e.pointerType=='mouse')hedef=(e.clientX/innerWidth-.5)*1.1});
+ // tut ve savur
+ const aci=e=>{const b=ra.getBoundingClientRect();return Math.atan2(e.clientY-b.top-R,e.clientX-b.left-R)};
+ ra.addEventListener('pointerdown',e=>{if(e.button)return;tut={a:aci(e),z:performance.now(),id:e.pointerId,t:0};surukledi=false;w=0});
+ addEventListener('pointermove',e=>{if(!tut||e.pointerId!=tut.id)return;let n=aci(e),d=n-tut.a;if(d>Math.PI)d-=2*Math.PI;if(d<-Math.PI)d+=2*Math.PI;const z=performance.now(),dt=Math.max(8,z-tut.z)/1000;tut.t+=Math.abs(d);if(tut.t>.05){surukledi=true;ra.classList.add('tut')}a+=d;s+=d*R;w=w*.6+.4*Math.max(-22,Math.min(22,d/dt));tut.a=n;tut.z=z;if(sakin)ciz()});
+ const birak=e=>{if(tut&&e.pointerId==tut.id){if(!surukledi)w=SAKIN;if(performance.now()-tut.z>90)w=SAKIN;tut=null;ra.classList.remove('tut');setTimeout(()=>surukledi=false,0)}};addEventListener('pointerup',birak);addEventListener('pointercancel',birak);
+ c.addEventListener('webglcontextlost',e=>{e.preventDefault();$('ac').classList.remove('var3d');gor=false});
+};
+bobin();
+// Tandem hadde: kalinlik x hiz sabit (kutle akisi)
+{const kal=[.12,.088,.064,.047,.034,.025],hiz=k=>(2.6*k/.12).toFixed(2)+'s';
+ $('had').innerHTML=`<div class="sac">${kal.map(k=>`<i style="--h:${k};--t:${hiz(k)}"></i>`).join('')}</div>`+[1,2,3,4,5].map(i=>{const k=kal[i],w=.17,b=.4,o=k/2+w/2,z=k/2+w+b/2,t=(+hiz(k).slice(0,-1)*3).toFixed(2);
+  const m=(c,y,t,ters)=>`<b class="mer${ters?' t':''}" style="--c:${c};--m:${y};--t:${t}s"></b>`;return `<div class="aya" style="left:${i*20-10}%">${m(b,-z,(t*b/w).toFixed(2),0)+m(b,z,(t*b/w).toFixed(2),1)+m(w,-o,t,1)+m(w,o,t,0)}</div>`}).join('')}
 if(!sakin)$('bas').addEventListener('pointermove',e=>{if(e.pointerType=='mouse')$('radar').style.setProperty('--isik',(e.clientX/innerWidth*70-35)+(e.clientY/innerHeight*30)+'deg')});
 function haftalar(){
  $('serit').innerHTML=all.map(x=>{const f=[...new Set(x.haberler.map(h=>h.firma).filter(Boolean))],y=f.length>4?[...f.slice(0,3),`ve ${f.length-3} firma daha`]:f;return `<a class="pl" href="${E(x.dosya)}" data-s aria-label="${x.yil} yılı ${x.hafta}. hafta, ${x.haberler.length} haber"><span class="no">${Z(x.hafta)}</span><small>${x.yil}, ${D(x.gonderildi).replace(/ \d{4}$/,'')}<br>${x.haberler.length} haber</small><ul>${y.map(a=>`<li>${E(a)}</li>`).join('')}</ul></a>`}).join('');uc()}
